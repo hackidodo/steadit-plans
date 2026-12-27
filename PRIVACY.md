@@ -56,7 +56,7 @@
 ## 변경과 문의
 
 - 내용이 바뀌면 이 글과 앱의 업데이트 내역으로 알립니다.
-- 개발자: hackidodo · 문의: https://github.com/hackidodo/steadit-plans/issues
+- 개발자: Slowstep · 문의: https://github.com/hackidodo/steadit-plans/issues
 
 ---
 
@@ -116,4 +116,4 @@ Effective Dec 28, 2026
 ## Changes and contact
 
 - Changes are announced on this page and in the app's update history.
-- Developer: hackidodo · Contact: https://github.com/hackidodo/steadit-plans/issues
+- Developer: Slowstep · Contact: https://github.com/hackidodo/steadit-plans/issues
