@@ -1,0 +1,26 @@
+{
+  "steadit_plan": 1,
+  "title": "2027 서울마라톤",
+  "target": "완주",
+  "due": "2027-03-21",
+  "unit": "분",
+  "about": "대회 3/21(일) · 풀코스, 10km · 정기 접수 마감",
+  "source": "https://seoul-marathon.com/96",
+  "checked": "2026-12-27",
+  "category": {
+    "name": "운동",
+    "icon": "run",
+    "color": 1
+  },
+  "items": [
+    {
+      "title": "대회: 서울마라톤",
+      "note": "집결 장소는 풀코스 광화문광장, 10km 잠실종합운동장입니다(예정). 출발 시각은 대회 안내에서 확인해 변경해 주세요.",
+      "kind": "CHECK",
+      "start": "2027-03-21",
+      "end": "2027-03-21",
+      "time": 420,
+      "dday": true
+    }
+  ]
+}

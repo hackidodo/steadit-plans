@@ -1,0 +1,78 @@
+#!/usr/bin/env python3
+"""plans/의 파일을 검사하고 index.json과 README의 표를 다시 만든다. 파일을 더하거나 고친 뒤 실행한다."""
+import datetime, json, pathlib, re, sys
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+KINDS = {"STUDY", "RUN", "WEIGHT", "CHECK"}
+
+
+def check(o):
+    """앱(readPlan)이 받아들이는 값인지 확인한다. 하나라도 틀리면 앱은 파일 전체를 열지 않는다."""
+    def need(ok, why):
+        if not ok:
+            raise ValueError(why)
+
+    def day(k, v):
+        d = datetime.date.fromisoformat(v)
+        need(2000 <= d.year <= 2100, f"{k}의 연도가 맞지 않습니다")
+        return d
+
+    def num(k, v, lo, hi):
+        need(isinstance(v, (int, float)) and not isinstance(v, bool) and lo <= v <= hi, f"{k}은(는) {lo}~{hi}여야 합니다")
+
+    need(o.get("steadit_plan") == 1, "steadit_plan이 1이 아닙니다")
+    for k, n in (("title", 100), ("about", 200)):
+        need(0 < len(o.get(k, "").strip()) <= n, f"{k}을(를) {n}자 이내로 적어 주세요")
+    day("due", o["due"])
+    c = o.get("category")
+    if c:
+        need(0 < len(c.get("name", "").strip()) <= 30, "카테고리 이름을 30자 이내로 적어 주세요")
+        num("color", c.get("color", 0), 0, 9)
+    need(1 <= len(o.get("items", [])) <= 500, "할 일은 1~500개여야 합니다")
+    for i in o["items"]:
+        t = i.get("title", "")
+        need(0 < len(t.strip()) <= 100, "할 일의 이름을 100자 이내로 적어 주세요")
+        need(len(i.get("note", "")) <= 1000, f"{t}: 메모가 1000자를 넘습니다")
+        need(i.get("kind") in KINDS, f"{t}: kind가 맞지 않습니다")
+        a, b = day("start", i["start"]), day("end", i["end"])
+        need(a <= b, f"{t}: 종료일이 시작일보다 빠릅니다")
+        num("time", i.get("time"), 0, 1439)
+        week = i.get("perWeek", 0)
+        num("perWeek", week, 0, 7)
+        if a != b and not week:
+            num("days", i.get("days"), 1, 127)
+        num("km", i.get("km", 0), 0, 500)
+        num("minutes", i.get("minutes", 30), 0 if i["kind"] in ("CHECK", "WEIGHT") or i.get("km") else 1, 1440)
+        need(not i.get("dday") or (a == b and not week), f"{t}: dday는 하루짜리 할 일에만 쓸 수 있습니다")
+
+
+def main():
+    plans, bad = [], 0
+    for f in sorted((ROOT / "plans").iterdir()):
+        try:
+            if not re.fullmatch(r"[a-z0-9-]{1,60}\.json", f.name):
+                raise ValueError("파일 이름은 영문 소문자, 숫자, 하이픈으로 60자 이내여야 합니다")
+            if f.stat().st_size > 1 << 20:
+                raise ValueError("1MB를 넘습니다")
+            o = json.loads(f.read_text("utf-8"))
+            check(o)
+            plans.append({"path": f"plans/{f.name}", "title": o["title"], "about": o["about"], "due": o["due"], "category": o.get("category")})
+        except (ValueError, KeyError, TypeError, AttributeError) as e:
+            bad += 1
+            print(f"{f.name}: {e!r}" if isinstance(e, KeyError) else f"{f.name}: {e}", file=sys.stderr)
+    if bad:
+        sys.exit(f"{bad}개 파일을 고친 뒤 다시 실행해 주세요. index.json은 바꾸지 않았습니다.")
+    plans.sort(key=lambda p: (p["due"], p["path"]))
+    (ROOT / "index.json").write_text(json.dumps({"steadit_index": 1, "plans": plans}, ensure_ascii=False, indent=2) + "\n", "utf-8")
+    cell = lambda t: t.replace("|", "\\|").replace("\n", " ")
+    rows = "\n".join(f"| [{cell(p['title'])}]({p['path']}) | {cell(p['about'])} | {p['due']} |" for p in plans)
+    r = ROOT / "README.md"
+    s = r.read_text("utf-8")
+    head, rest = s.split("<!-- plans -->\n", 1)
+    tail = rest.split("<!-- /plans -->", 1)[1]
+    r.write_text(f"{head}<!-- plans -->\n| 계획 | 내용 | 목표일 |\n|---|---|---|\n{rows}\n<!-- /plans -->{tail}", "utf-8")
+    print(f"계획 {len(plans)}개를 등록했습니다.")
+
+
+if __name__ == "__main__":
+    main()

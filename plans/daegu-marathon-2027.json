@@ -1,0 +1,26 @@
+{
+  "steadit_plan": 1,
+  "title": "2027 대구마라톤",
+  "target": "완주",
+  "due": "2027-02-28",
+  "unit": "분",
+  "about": "대회 2/28(일) 08:00 · 풀코스, 10km, 건강달리기 · 정기 접수 마감",
+  "source": "https://www.kbmaeil.com/article/20260920500342",
+  "checked": "2026-12-27",
+  "category": {
+    "name": "운동",
+    "icon": "run",
+    "color": 1
+  },
+  "items": [
+    {
+      "title": "대회: 대구마라톤",
+      "note": "출발과 도착은 국채보상운동기념공원입니다. 세부 일정은 대회 공지에서 확인해 주세요.",
+      "kind": "CHECK",
+      "start": "2027-02-28",
+      "end": "2027-02-28",
+      "time": 480,
+      "dday": true
+    }
+  ]
+}
