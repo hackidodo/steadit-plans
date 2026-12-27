@@ -2,7 +2,7 @@
   "steadit_index": 1,
   "plans": [
     {
-      "path": "plans/korean-history-82.json",
+      "path": "plans/2027/korean-history/round-82.json",
       "title": "한국사능력검정시험 제82회",
       "about": "심화 · 접수 1/12~1/19 · 시험 2/13",
       "due": "2027-02-13",
@@ -13,7 +13,7 @@
       }
     },
     {
-      "path": "plans/daegu-marathon-2027.json",
+      "path": "plans/2027/daegu-marathon/race.json",
       "title": "2027 대구마라톤",
       "about": "대회 2/28(일) 08:00 · 풀코스, 10km, 건강달리기 · 정기 접수 마감",
       "due": "2027-02-28",
@@ -24,7 +24,7 @@
       }
     },
     {
-      "path": "plans/seoul-marathon-2027.json",
+      "path": "plans/2027/seoul-marathon/race.json",
       "title": "2027 서울마라톤",
       "about": "대회 3/21(일) · 풀코스, 10km · 정기 접수 마감",
       "due": "2027-03-21",
@@ -35,7 +35,7 @@
       }
     },
     {
-      "path": "plans/korean-history-83.json",
+      "path": "plans/2027/korean-history/round-83.json",
       "title": "한국사능력검정시험 제83회",
       "about": "심화·기본 · 접수 4/20~4/27 · 시험 5/23",
       "due": "2027-05-23",
@@ -46,7 +46,7 @@
       }
     },
     {
-      "path": "plans/engineer-information-processing-2027-1.json",
+      "path": "plans/2027/engineer-information-processing/round-1.json",
       "title": "정보처리기사 2027년 제1회",
       "about": "필기 접수 1/18~1/21 · 필기 2/12~3/2 · 실기 4/18",
       "due": "2027-06-11",
@@ -57,7 +57,7 @@
       }
     },
     {
-      "path": "plans/korean-history-84.json",
+      "path": "plans/2027/korean-history/round-84.json",
       "title": "한국사능력검정시험 제84회",
       "about": "심화·기본 · 접수 7/6~7/13 · 시험 8/7",
       "due": "2027-08-07",
@@ -68,7 +68,7 @@
       }
     },
     {
-      "path": "plans/engineer-information-processing-2027-2.json",
+      "path": "plans/2027/engineer-information-processing/round-2.json",
       "title": "정보처리기사 2027년 제2회",
       "about": "필기 접수 4/12~4/15 · 필기 5/7~5/26 · 실기 7/10",
       "due": "2027-09-10",
@@ -79,7 +79,7 @@
       }
     },
     {
-      "path": "plans/korean-history-85.json",
+      "path": "plans/2027/korean-history/round-85.json",
       "title": "한국사능력검정시험 제85회",
       "about": "심화 · 접수 9/6~9/13 · 시험 10/16",
       "due": "2027-10-16",
@@ -90,7 +90,7 @@
       }
     },
     {
-      "path": "plans/korean-history-86.json",
+      "path": "plans/2027/korean-history/round-86.json",
       "title": "한국사능력검정시험 제86회",
       "about": "심화 · 접수 11/2~11/9 · 시험 11/27",
       "due": "2027-11-27",
@@ -101,7 +101,7 @@
       }
     },
     {
-      "path": "plans/engineer-information-processing-2027-3.json",
+      "path": "plans/2027/engineer-information-processing/round-3.json",
       "title": "정보처리기사 2027년 제3회",
       "about": "필기 접수 7/20~7/23 · 필기 8/13~9/1 · 실기 11/6",
       "due": "2027-12-31",

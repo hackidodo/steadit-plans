@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""plans/의 파일을 검사하고 index.json과 README의 표를 다시 만든다. 파일을 더하거나 고친 뒤 실행한다."""
-import datetime, json, pathlib, re, sys
+"""plans/<연도>/<종류>/의 파일을 검사하고 index.json과 README의 표를 다시 만든다. 파일을 더하거나 고치거나 지운 뒤 실행한다."""
+import datetime, itertools, json, pathlib, re, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 KINDS = {"STUDY", "RUN", "WEIGHT", "CHECK"}
@@ -48,30 +48,39 @@ def check(o):
 
 def main():
     plans, bad = [], 0
-    for f in sorted((ROOT / "plans").iterdir()):
+    for f in sorted(p for p in (ROOT / "plans").rglob("*") if p.is_file() and not p.name.startswith(".")):
+        path = f.relative_to(ROOT).as_posix()
         try:
-            if not re.fullmatch(r"[a-z0-9-]{1,60}\.json", f.name):
-                raise ValueError("파일 이름은 영문 소문자, 숫자, 하이픈으로 60자 이내여야 합니다")
+            m = re.fullmatch(r"plans/(\d{4})/[a-z0-9-]{1,40}/[a-z0-9-]{1,40}\.json", path)
+            if not m:
+                raise ValueError("plans/<연도>/<종류>/<이름>.json에 두고, 종류와 이름은 영문 소문자, 숫자, 하이픈으로 40자 이내여야 합니다")
             if f.stat().st_size > 1 << 20:
                 raise ValueError("1MB를 넘습니다")
             o = json.loads(f.read_text("utf-8"))
             check(o)
-            plans.append({"path": f"plans/{f.name}", "title": o["title"], "about": o["about"], "due": o["due"], "category": o.get("category")})
+            if o["due"][:4] != m[1]:
+                raise ValueError(f"목표일이 {o['due']}이므로 plans/{o['due'][:4]}/에 두어야 합니다")
+            plans.append({"path": path, "title": o["title"], "about": o["about"], "due": o["due"], "category": o.get("category")})
         except (ValueError, KeyError, TypeError, AttributeError) as e:
             bad += 1
-            print(f"{f.name}: {e!r}" if isinstance(e, KeyError) else f"{f.name}: {e}", file=sys.stderr)
+            print(f"{path}: {e!r}" if isinstance(e, KeyError) else f"{path}: {e}", file=sys.stderr)
     if bad:
         sys.exit(f"{bad}개 파일을 고친 뒤 다시 실행해 주세요. index.json은 바꾸지 않았습니다.")
     plans.sort(key=lambda p: (p["due"], p["path"]))
     (ROOT / "index.json").write_text(json.dumps({"steadit_index": 1, "plans": plans}, ensure_ascii=False, indent=2) + "\n", "utf-8")
     cell = lambda t: t.replace("|", "\\|").replace("\n", " ")
-    rows = "\n".join(f"| [{cell(p['title'])}]({p['path']}) | {cell(p['about'])} | {p['due']} |" for p in plans)
+    row = lambda p: f"| [{cell(p['title'])}]({p['path']}) | {cell(p['about'])} | {p['due']} |"
+    years = itertools.groupby(plans, lambda p: p["due"][:4])
+    tables = "\n\n".join(f"### {y}년\n\n| 계획 | 내용 | 목표일 |\n|---|---|---|\n" + "\n".join(map(row, l)) for y, l in years)
     r = ROOT / "README.md"
     s = r.read_text("utf-8")
     head, rest = s.split("<!-- plans -->\n", 1)
     tail = rest.split("<!-- /plans -->", 1)[1]
-    r.write_text(f"{head}<!-- plans -->\n| 계획 | 내용 | 목표일 |\n|---|---|---|\n{rows}\n<!-- /plans -->{tail}", "utf-8")
+    r.write_text(f"{head}<!-- plans -->\n{tables}\n<!-- /plans -->{tail}", "utf-8")
     print(f"계획 {len(plans)}개를 등록했습니다.")
+    old = sorted(d.name for d in (ROOT / "plans").iterdir() if d.is_dir() and d.name < str(datetime.date.today().year))
+    if old:
+        print(f"지난 연도의 폴더가 있습니다: {', '.join(old)}. 지우고 다시 실행하면 목록에서 빠집니다.")
 
 
 if __name__ == "__main__":
