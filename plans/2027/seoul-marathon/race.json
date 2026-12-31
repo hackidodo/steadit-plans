@@ -1,6 +1,7 @@
 {
   "steadit_plan": 1,
   "title": "2027 서울마라톤",
+  "group": "마라톤",
   "target": "완주",
   "due": "2027-03-21",
   "unit": "분",

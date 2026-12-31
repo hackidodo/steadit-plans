@@ -21,7 +21,7 @@ def check(o):
         need(isinstance(v, (int, float)) and not isinstance(v, bool) and lo <= v <= hi, f"{k}은(는) {lo}~{hi}여야 합니다")
 
     need(o.get("steadit_plan") == 1, "steadit_plan이 1이 아닙니다")
-    for k, n in (("title", 100), ("about", 200)):
+    for k, n in (("title", 100), ("group", 40), ("about", 200)):
         need(0 < len(o.get(k, "").strip()) <= n, f"{k}을(를) {n}자 이내로 적어 주세요")
     day("due", o["due"])
     c = o.get("category")
@@ -60,7 +60,7 @@ def main():
             check(o)
             if o["due"][:4] != m[1]:
                 raise ValueError(f"목표일이 {o['due']}이므로 plans/{o['due'][:4]}/에 두어야 합니다")
-            plans.append({"path": path, "title": o["title"], "about": o["about"], "due": o["due"], "category": o.get("category")})
+            plans.append({"path": path, "title": o["title"], "group": o["group"], "about": o["about"], "due": o["due"], "category": o.get("category")})
         except (ValueError, KeyError, TypeError, AttributeError) as e:
             bad += 1
             print(f"{path}: {e!r}" if isinstance(e, KeyError) else f"{path}: {e}", file=sys.stderr)
@@ -70,8 +70,13 @@ def main():
     (ROOT / "index.json").write_text(json.dumps({"steadit_index": 1, "plans": plans}, ensure_ascii=False, indent=2) + "\n", "utf-8")
     cell = lambda t: t.replace("|", "\\|").replace("\n", " ")
     row = lambda p: f"| [{cell(p['title'])}]({p['path']}) | {cell(p['about'])} | {p['due']} |"
-    years = itertools.groupby(plans, lambda p: p["due"][:4])
-    tables = "\n\n".join(f"### {y}년\n\n| 계획 | 내용 | 목표일 |\n|---|---|---|\n" + "\n".join(map(row, l)) for y, l in years)
+    tables = []
+    for y, l in itertools.groupby(plans, lambda p: p["due"][:4]):
+        tables.append(f"### {y}년")
+        l = list(l)
+        for g in dict.fromkeys(p["group"] for p in l):
+            tables.append(f"#### {cell(g)}\n\n| 계획 | 내용 | 목표일 |\n|---|---|---|\n" + "\n".join(row(p) for p in l if p["group"] == g))
+    tables = "\n\n".join(tables)
     r = ROOT / "README.md"
     s = r.read_text("utf-8")
     head, rest = s.split("<!-- plans -->\n", 1)
