@@ -4,6 +4,12 @@ import datetime, itertools, json, pathlib, re, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 KINDS = {"STUDY", "RUN", "WEIGHT", "CHECK"}
+# 앱의 목록과 README에 나오는 분야의 순서. 여기에 없는 분야는 맨 뒤에 온다.
+AREAS = ["한국사·어학", "국가기술자격", "국가전문자격", "공무원", "보건의료", "학력", "대회"]
+
+
+def rank(area):
+    return (AREAS.index(area) if area in AREAS else len(AREAS), area)
 
 
 def check(o):
@@ -66,15 +72,15 @@ def main():
             print(f"{path}: {e!r}" if isinstance(e, KeyError) else f"{path}: {e}", file=sys.stderr)
     if bad:
         sys.exit(f"{bad}개 파일을 고친 뒤 다시 실행해 주세요. index.json은 바꾸지 않았습니다.")
-    plans.sort(key=lambda p: (p["due"], p["path"]))
+    plans.sort(key=lambda p: (rank(p["area"]), p["due"], p["path"]))
     (ROOT / "index.json").write_text(json.dumps({"steadit_index": 1, "plans": plans}, ensure_ascii=False, indent=2) + "\n", "utf-8")
     cell = lambda t: t.replace("|", "\\|").replace("\n", " ")
     row = lambda p: f"| [{cell(p['title'])}]({p['path']}) | {cell(p['about'])} | {p['due']} |"
     tables = []
-    for y, l in itertools.groupby(plans, lambda p: p["due"][:4]):
+    for y, l in itertools.groupby(sorted(plans, key=lambda p: p["due"][:4]), lambda p: p["due"][:4]):
         tables.append(f"### {y}년")
         l = list(l)
-        for a in sorted({p["area"] for p in l}):
+        for a in sorted({p["area"] for p in l}, key=rank):
             same = sorted((p for p in l if p["area"] == a), key=lambda p: (p["group"], p["due"], p["path"]))
             tables.append(f"#### {cell(a)}\n\n| 계획 | 내용 | 목표일 |\n|---|---|---|\n" + "\n".join(map(row, same)))
     tables = "\n\n".join(tables)

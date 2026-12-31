@@ -2,36 +2,10 @@
   "steadit_index": 1,
   "plans": [
     {
-      "path": "plans/2027/herbal-pharmacist/round-28.json",
-      "title": "한약사 국가시험 2027년 제28회",
-      "group": "한약사 국가시험",
-      "area": "보건의료",
-      "about": "접수 마감 · 필기 1/6",
-      "due": "2027-01-06",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/physician/round-92.json",
-      "title": "의사 국가시험 2027년 제92회",
-      "group": "의사 국가시험",
-      "area": "보건의료",
-      "about": "접수 마감 · 필기 1/7~1/8",
-      "due": "2027-01-08",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
       "path": "plans/2027/topik-pbt/round-110.json",
       "title": "한국어능력시험(TOPIK) PBT 2027년 제110회",
       "group": "한국어능력시험(TOPIK) PBT",
-      "area": "능력검정·학력",
+      "area": "한국사·어학",
       "about": "접수 마감 · 필기 1/10",
       "due": "2027-01-10",
       "category": {
@@ -41,50 +15,11 @@
       }
     },
     {
-      "path": "plans/2027/dentist/round-79.json",
-      "title": "치과의사 국가시험 2027년 제79회",
-      "group": "치과의사 국가시험",
-      "area": "보건의료",
-      "about": "접수 마감 · 필기 1/14",
-      "due": "2027-01-14",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/korean-medicine-doctor/round-82.json",
-      "title": "한의사 국가시험 2027년 제82회",
-      "group": "한의사 국가시험",
-      "area": "보건의료",
-      "about": "접수 마감 · 필기 1/15",
-      "due": "2027-01-15",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/midwife/round-38.json",
-      "title": "조산사 국가시험 2027년 제38회",
-      "group": "조산사 국가시험",
-      "area": "보건의료",
-      "about": "접수 마감 · 필기 1/15",
-      "due": "2027-01-15",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/bar-exam/round-16.json",
-      "title": "변호사시험 2027년 제16회",
-      "group": "변호사시험",
-      "area": "국가전문자격",
-      "about": "접수 마감 · 필기 1/12~1/16",
+      "path": "plans/2027/toeic/01-16.json",
+      "title": "토익(TOEIC) 2027년 1월 16일",
+      "group": "토익(TOEIC)",
+      "area": "한국사·어학",
+      "about": "정기 접수 11/30~1/4 · 시험 1/16 · 발표 1/26",
       "due": "2027-01-16",
       "category": {
         "name": "시험",
@@ -93,12 +28,12 @@
       }
     },
     {
-      "path": "plans/2027/social-worker-1/round-25.json",
-      "title": "사회복지사 1급 2027년 제25회",
-      "group": "사회복지사 1급",
-      "area": "국가전문자격",
-      "about": "정기 접수 마감 · 시험 1/16",
-      "due": "2027-01-16",
+      "path": "plans/2027/toeic/01-31.json",
+      "title": "토익(TOEIC) 2027년 1월 31일",
+      "group": "토익(TOEIC)",
+      "area": "한국사·어학",
+      "about": "정기 접수 12/14~1/18 · 시험 1/31 · 발표 2/9",
+      "due": "2027-01-31",
       "category": {
         "name": "시험",
         "icon": "pencil",
@@ -106,12 +41,12 @@
       }
     },
     {
-      "path": "plans/2027/pharmacist/round-78.json",
-      "title": "약사 국가시험 2027년 제78회",
-      "group": "약사 국가시험",
-      "area": "보건의료",
-      "about": "접수 마감 · 필기 1/21",
-      "due": "2027-01-21",
+      "path": "plans/2027/korean-history/round-82.json",
+      "title": "한국사능력검정시험 제82회",
+      "group": "한국사능력검정시험",
+      "area": "한국사·어학",
+      "about": "심화 · 접수 1/12~1/19 · 시험 2/13",
+      "due": "2027-02-13",
       "category": {
         "name": "시험",
         "icon": "pencil",
@@ -119,12 +54,545 @@
       }
     },
     {
-      "path": "plans/2027/nurse/round-67.json",
-      "title": "간호사 국가시험 2027년 제67회",
-      "group": "간호사 국가시험",
-      "area": "보건의료",
-      "about": "접수 마감 · 필기 1/22",
-      "due": "2027-01-22",
+      "path": "plans/2027/toeic/02-14.json",
+      "title": "토익(TOEIC) 2027년 2월 14일",
+      "group": "토익(TOEIC)",
+      "area": "한국사·어학",
+      "about": "정기 접수 12/28~2/1 · 시험 2/14 · 발표 2/25",
+      "due": "2027-02-14",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/topik-ibt/round-17.json",
+      "title": "한국어능력시험(TOPIK) IBT 2027년 제17회",
+      "group": "한국어능력시험(TOPIK) IBT",
+      "area": "한국사·어학",
+      "about": "접수 마감 · 필기 2/20",
+      "due": "2027-02-20",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/toeic/02-21.json",
+      "title": "토익(TOEIC) 2027년 2월 21일",
+      "group": "토익(TOEIC)",
+      "area": "한국사·어학",
+      "about": "정기 접수 1/4~2/8 · 시험 2/21 · 발표 3/2",
+      "due": "2027-02-21",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/toeic/02-28.json",
+      "title": "토익(TOEIC) 2027년 2월 28일",
+      "group": "토익(TOEIC)",
+      "area": "한국사·어학",
+      "about": "정기 접수 1/11~2/15 · 시험 2/28 · 발표 3/9",
+      "due": "2027-02-28",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/toeic/03-14.json",
+      "title": "토익(TOEIC) 2027년 3월 14일",
+      "group": "토익(TOEIC)",
+      "area": "한국사·어학",
+      "about": "정기 접수 1/25~3/1 · 시험 3/14 · 발표 3/23",
+      "due": "2027-03-14",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/topik-ibt/round-18.json",
+      "title": "한국어능력시험(TOPIK) IBT 2027년 제18회",
+      "group": "한국어능력시험(TOPIK) IBT",
+      "area": "한국사·어학",
+      "about": "접수 1/12~1/18 · 필기 3/20",
+      "due": "2027-03-20",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/topik-speaking/round-13.json",
+      "title": "한국어능력시험(TOPIK) 말하기 2027년 제13회",
+      "group": "한국어능력시험(TOPIK) 말하기",
+      "area": "한국사·어학",
+      "about": "접수 1/12~1/18 · 말하기 3/20",
+      "due": "2027-03-20",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/toeic/03-28.json",
+      "title": "토익(TOEIC) 2027년 3월 28일",
+      "group": "토익(TOEIC)",
+      "area": "한국사·어학",
+      "about": "정기 접수 2/8~3/15 · 시험 3/28 · 발표 4/6",
+      "due": "2027-03-28",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/toeic/04-11.json",
+      "title": "토익(TOEIC) 2027년 4월 11일",
+      "group": "토익(TOEIC)",
+      "area": "한국사·어학",
+      "about": "정기 접수 2/22~3/29 · 시험 4/11 · 발표 4/20",
+      "due": "2027-04-11",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/topik-pbt/round-111.json",
+      "title": "한국어능력시험(TOPIK) PBT 2027년 제111회",
+      "group": "한국어능력시험(TOPIK) PBT",
+      "area": "한국사·어학",
+      "about": "접수 1/26~2/1 · 필기 4/11",
+      "due": "2027-04-11",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/toeic/04-25.json",
+      "title": "토익(TOEIC) 2027년 4월 25일",
+      "group": "토익(TOEIC)",
+      "area": "한국사·어학",
+      "about": "정기 접수 3/8~4/12 · 시험 4/25 · 발표 5/4",
+      "due": "2027-04-25",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/toeic/05-09.json",
+      "title": "토익(TOEIC) 2027년 5월 9일",
+      "group": "토익(TOEIC)",
+      "area": "한국사·어학",
+      "about": "정기 접수 3/22~4/26 · 시험 5/9 · 발표 5/18",
+      "due": "2027-05-09",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/topik-pbt/round-112.json",
+      "title": "한국어능력시험(TOPIK) PBT 2027년 제112회",
+      "group": "한국어능력시험(TOPIK) PBT",
+      "area": "한국사·어학",
+      "about": "접수 3/9~3/15 · 필기 5/16",
+      "due": "2027-05-16",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/korean-history/round-83.json",
+      "title": "한국사능력검정시험 제83회",
+      "group": "한국사능력검정시험",
+      "area": "한국사·어학",
+      "about": "심화·기본 · 접수 4/20~4/27 · 시험 5/23",
+      "due": "2027-05-23",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/toeic/05-30.json",
+      "title": "토익(TOEIC) 2027년 5월 30일",
+      "group": "토익(TOEIC)",
+      "area": "한국사·어학",
+      "about": "정기 접수 4/12~5/17 · 시험 5/30 · 발표 6/8",
+      "due": "2027-05-30",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/toeic/06-12.json",
+      "title": "토익(TOEIC) 2027년 6월 12일",
+      "group": "토익(TOEIC)",
+      "area": "한국사·어학",
+      "about": "정기 접수 4/26~5/31 · 시험 6/12 · 발표 6/22",
+      "due": "2027-06-12",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/topik-ibt/round-19.json",
+      "title": "한국어능력시험(TOPIK) IBT 2027년 제19회",
+      "group": "한국어능력시험(TOPIK) IBT",
+      "area": "한국사·어학",
+      "about": "접수 4/6~4/12 · 필기 6/12",
+      "due": "2027-06-12",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/topik-speaking/round-14.json",
+      "title": "한국어능력시험(TOPIK) 말하기 2027년 제14회",
+      "group": "한국어능력시험(TOPIK) 말하기",
+      "area": "한국사·어학",
+      "about": "접수 4/6~4/12 · 말하기 6/12",
+      "due": "2027-06-12",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/toeic/06-27.json",
+      "title": "토익(TOEIC) 2027년 6월 27일",
+      "group": "토익(TOEIC)",
+      "area": "한국사·어학",
+      "about": "정기 접수 5/10~6/14 · 시험 6/27 · 발표 7/6",
+      "due": "2027-06-27",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/topik-pbt/round-113.json",
+      "title": "한국어능력시험(TOPIK) PBT 2027년 제113회",
+      "group": "한국어능력시험(TOPIK) PBT",
+      "area": "한국사·어학",
+      "about": "접수 4/20~4/26 · 필기 7/4",
+      "due": "2027-07-04",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/toeic/07-11.json",
+      "title": "토익(TOEIC) 2027년 7월 11일",
+      "group": "토익(TOEIC)",
+      "area": "한국사·어학",
+      "about": "정기 접수 5/24~6/28 · 시험 7/11 · 발표 7/20",
+      "due": "2027-07-11",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/toeic/07-25.json",
+      "title": "토익(TOEIC) 2027년 7월 25일",
+      "group": "토익(TOEIC)",
+      "area": "한국사·어학",
+      "about": "정기 접수 6/7~7/12 · 시험 7/25 · 발표 8/3",
+      "due": "2027-07-25",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/korean-history/round-84.json",
+      "title": "한국사능력검정시험 제84회",
+      "group": "한국사능력검정시험",
+      "area": "한국사·어학",
+      "about": "심화·기본 · 접수 7/6~7/13 · 시험 8/7",
+      "due": "2027-08-07",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/toeic/08-08.json",
+      "title": "토익(TOEIC) 2027년 8월 8일",
+      "group": "토익(TOEIC)",
+      "area": "한국사·어학",
+      "about": "정기 접수 6/21~7/26 · 시험 8/8 · 발표 8/17",
+      "due": "2027-08-08",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/toeic/08-22.json",
+      "title": "토익(TOEIC) 2027년 8월 22일",
+      "group": "토익(TOEIC)",
+      "area": "한국사·어학",
+      "about": "정기 접수 7/5~8/9 · 시험 8/22 · 발표 9/2",
+      "due": "2027-08-22",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/topik-ibt/round-20.json",
+      "title": "한국어능력시험(TOPIK) IBT 2027년 제20회",
+      "group": "한국어능력시험(TOPIK) IBT",
+      "area": "한국사·어학",
+      "about": "접수 7/6~7/12 · 필기 8/28",
+      "due": "2027-08-28",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/toeic/08-29.json",
+      "title": "토익(TOEIC) 2027년 8월 29일",
+      "group": "토익(TOEIC)",
+      "area": "한국사·어학",
+      "about": "정기 접수 7/12~8/16 · 시험 8/29 · 발표 9/7",
+      "due": "2027-08-29",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/toeic/09-12.json",
+      "title": "토익(TOEIC) 2027년 9월 12일",
+      "group": "토익(TOEIC)",
+      "area": "한국사·어학",
+      "about": "정기 접수 7/26~8/30 · 시험 9/12 · 발표 9/21",
+      "due": "2027-09-12",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/toeic/09-26.json",
+      "title": "토익(TOEIC) 2027년 9월 26일",
+      "group": "토익(TOEIC)",
+      "area": "한국사·어학",
+      "about": "정기 접수 8/9~9/13 · 시험 9/26 · 발표 10/5",
+      "due": "2027-09-26",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/korean-history/round-85.json",
+      "title": "한국사능력검정시험 제85회",
+      "group": "한국사능력검정시험",
+      "area": "한국사·어학",
+      "about": "심화 · 접수 9/6~9/13 · 시험 10/16",
+      "due": "2027-10-16",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/toeic/10-17.json",
+      "title": "토익(TOEIC) 2027년 10월 17일",
+      "group": "토익(TOEIC)",
+      "area": "한국사·어학",
+      "about": "정기 접수 8/30~10/4 · 시험 10/17 · 발표 10/26",
+      "due": "2027-10-17",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/topik-pbt/round-114.json",
+      "title": "한국어능력시험(TOPIK) PBT 2027년 제114회",
+      "group": "한국어능력시험(TOPIK) PBT",
+      "area": "한국사·어학",
+      "about": "접수 8/3~8/9 · 필기 10/17",
+      "due": "2027-10-17",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/topik-ibt/round-21.json",
+      "title": "한국어능력시험(TOPIK) IBT 2027년 제21회",
+      "group": "한국어능력시험(TOPIK) IBT",
+      "area": "한국사·어학",
+      "about": "접수 8/17~8/23 · 필기 10/23",
+      "due": "2027-10-23",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/topik-speaking/round-15.json",
+      "title": "한국어능력시험(TOPIK) 말하기 2027년 제15회",
+      "group": "한국어능력시험(TOPIK) 말하기",
+      "area": "한국사·어학",
+      "about": "접수 8/17~8/23 · 말하기 10/23",
+      "due": "2027-10-23",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/toeic/10-31.json",
+      "title": "토익(TOEIC) 2027년 10월 31일",
+      "group": "토익(TOEIC)",
+      "area": "한국사·어학",
+      "about": "정기 접수 9/13~10/18 · 시험 10/31 · 발표 11/9",
+      "due": "2027-10-31",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/toeic/11-14.json",
+      "title": "토익(TOEIC) 2027년 11월 14일",
+      "group": "토익(TOEIC)",
+      "area": "한국사·어학",
+      "about": "정기 접수 9/27~11/1 · 시험 11/14 · 발표 11/23",
+      "due": "2027-11-14",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/topik-pbt/round-115.json",
+      "title": "한국어능력시험(TOPIK) PBT 2027년 제115회",
+      "group": "한국어능력시험(TOPIK) PBT",
+      "area": "한국사·어학",
+      "about": "접수 8/31~9/6 · 필기 11/14",
+      "due": "2027-11-14",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/korean-history/round-86.json",
+      "title": "한국사능력검정시험 제86회",
+      "group": "한국사능력검정시험",
+      "area": "한국사·어학",
+      "about": "심화 · 접수 11/2~11/9 · 시험 11/27",
+      "due": "2027-11-27",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/topik-ibt/round-22.json",
+      "title": "한국어능력시험(TOPIK) IBT 2027년 제22회",
+      "group": "한국어능력시험(TOPIK) IBT",
+      "area": "한국사·어학",
+      "about": "접수 9/21~9/27 · 필기 11/27",
+      "due": "2027-11-27",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/toeic/11-28.json",
+      "title": "토익(TOEIC) 2027년 11월 28일",
+      "group": "토익(TOEIC)",
+      "area": "한국사·어학",
+      "about": "정기 접수 10/11~11/15 · 시험 11/28 · 발표 12/7",
+      "due": "2027-11-28",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/toeic/12-12.json",
+      "title": "토익(TOEIC) 2027년 12월 12일",
+      "group": "토익(TOEIC)",
+      "area": "한국사·어학",
+      "about": "정기 접수 10/25~11/29 · 시험 12/12 · 발표 12/21",
+      "due": "2027-12-12",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/toeic/12-25.json",
+      "title": "토익(TOEIC) 2027년 12월 25일",
+      "group": "토익(TOEIC)",
+      "area": "한국사·어학",
+      "about": "정기 접수 11/8~12/13 · 시험 12/25 · 발표 1/4",
+      "due": "2027-12-25",
       "category": {
         "name": "시험",
         "icon": "pencil",
@@ -145,71 +613,6 @@
       }
     },
     {
-      "path": "plans/2027/health-educator/round-18.json",
-      "title": "보건교육사 국가시험 2027년 제18회",
-      "group": "보건교육사 국가시험",
-      "area": "보건의료",
-      "about": "접수 마감 · 필기 1/29",
-      "due": "2027-01-29",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/assistive-technology-practitioner/round-9.json",
-      "title": "보조공학사 국가시험 2027년 제9회",
-      "group": "보조공학사 국가시험",
-      "area": "보건의료",
-      "about": "접수 마감 · 필기 1/30",
-      "due": "2027-01-30",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/rehabilitation-counselor/round-11.json",
-      "title": "장애인재활상담사 국가시험 2027년 제11회",
-      "group": "장애인재활상담사 국가시험",
-      "area": "보건의료",
-      "about": "접수 마감 · 필기 1/30",
-      "due": "2027-01-30",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/korean-history/round-82.json",
-      "title": "한국사능력검정시험 제82회",
-      "group": "한국사능력검정시험",
-      "area": "능력검정·학력",
-      "about": "심화 · 접수 1/12~1/19 · 시험 2/13",
-      "due": "2027-02-13",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/prosthetist-orthotist/round-27.json",
-      "title": "의지·보조기기사 국가시험 2027년 제27회",
-      "group": "의지·보조기기사 국가시험",
-      "area": "보건의료",
-      "about": "접수 마감 · 실기 2/13",
-      "due": "2027-02-13",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
       "path": "plans/2027/business-data-visualization/02-practical.json",
       "title": "경영정보시각화능력 2027년 2월 실기",
       "group": "경영정보시각화능력",
@@ -220,188 +623,6 @@
         "name": "시험",
         "icon": "pencil",
         "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/topik-ibt/round-17.json",
-      "title": "한국어능력시험(TOPIK) IBT 2027년 제17회",
-      "group": "한국어능력시험(TOPIK) IBT",
-      "area": "능력검정·학력",
-      "about": "접수 마감 · 필기 2/20",
-      "due": "2027-02-20",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/water-treatment-operator/round-41.json",
-      "title": "정수시설운영관리사 2027년 제41회",
-      "group": "정수시설운영관리사",
-      "area": "국가전문자격",
-      "about": "접수 1/18~1/22 · 1·2차 2/20",
-      "due": "2027-02-20",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/fire-officer-candidate/round-33.json",
-      "title": "소방간부후보생 2027년 제33기",
-      "group": "소방간부후보생",
-      "area": "공무원",
-      "about": "접수 마감 · 필기 1/16 · 체력 2/11 · 면접 2/24~2/25",
-      "due": "2027-02-25",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/psat/advanced.json",
-      "title": "공직적격성평가(PSAT) 2027년 심화",
-      "group": "공직적격성평가(PSAT)",
-      "area": "공무원",
-      "about": "접수 1/18~1/22 · 필기 2/27",
-      "due": "2027-02-27",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/daegu-marathon/race.json",
-      "title": "2027 대구마라톤",
-      "group": "마라톤",
-      "area": "대회",
-      "about": "대회 2/28(일) 08:00 · 풀코스, 10km, 건강달리기 · 정기 접수 마감",
-      "due": "2027-02-28",
-      "category": {
-        "name": "운동",
-        "icon": "run",
-        "color": 1
-      }
-    },
-    {
-      "path": "plans/2027/architect/exam.json",
-      "title": "건축사 자격시험 2027년",
-      "group": "건축사 자격시험",
-      "area": "국가전문자격",
-      "about": "접수 1/6~1/13 · 필기 3/6",
-      "due": "2027-03-06",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/firefighter/exam.json",
-      "title": "소방공무원 공채 2027년",
-      "group": "소방공무원 공채",
-      "area": "공무원",
-      "about": "접수 2/1~2/5 · 필기 3/6",
-      "due": "2027-03-06",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/coast-guard-officer/round-1.json",
-      "title": "해양경찰 순경 공채 2027년 제1차",
-      "group": "해양경찰 순경 공채",
-      "area": "공무원",
-      "about": "접수 미공고 · 필기 3/13",
-      "due": "2027-03-13",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/self-study-degree/stage-1.json",
-      "title": "독학학위제 2027년 1과정(교양과정)",
-      "group": "독학학위제",
-      "area": "능력검정·학력",
-      "about": "접수 1/26~2/2 · 필기 3/14",
-      "due": "2027-03-14",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/nursing-assistant/first-half.json",
-      "title": "간호조무사 국가시험 2027년 상반기",
-      "group": "간호조무사 국가시험",
-      "area": "보건의료",
-      "about": "접수 1/11~1/28 · 필기 3/12~3/20",
-      "due": "2027-03-20",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/police-officer/first-half.json",
-      "title": "경찰 순경 공채 2027년 상반기",
-      "group": "경찰 순경 공채",
-      "area": "공무원",
-      "about": "접수 미공고 · 필기 3/20",
-      "due": "2027-03-20",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/topik-ibt/round-18.json",
-      "title": "한국어능력시험(TOPIK) IBT 2027년 제18회",
-      "group": "한국어능력시험(TOPIK) IBT",
-      "area": "능력검정·학력",
-      "about": "접수 1/12~1/18 · 필기 3/20",
-      "due": "2027-03-20",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/topik-speaking/round-13.json",
-      "title": "한국어능력시험(TOPIK) 말하기 2027년 제13회",
-      "group": "한국어능력시험(TOPIK) 말하기",
-      "area": "능력검정·학력",
-      "about": "접수 1/12~1/18 · 말하기 3/20",
-      "due": "2027-03-20",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/seoul-marathon/race.json",
-      "title": "2027 서울마라톤",
-      "group": "마라톤",
-      "area": "대회",
-      "about": "대회 3/21(일) · 풀코스, 10km · 정기 접수 마감",
-      "due": "2027-03-21",
-      "category": {
-        "name": "운동",
-        "icon": "run",
-        "color": 1
       }
     },
     {
@@ -535,19 +756,6 @@
       }
     },
     {
-      "path": "plans/2027/train-driver-license/round-1.json",
-      "title": "철도차량 운전면허 2027년 제1차",
-      "group": "철도차량 운전면허",
-      "area": "국가전문자격",
-      "about": "필기 접수 1/19~1/20 · 필기 1/28~1/29 · 기능 2/15~4/4",
-      "due": "2027-04-04",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
       "path": "plans/2027/broadcast-communication-engineer/round-1.json",
       "title": "방송통신기사 2027년 제1회",
       "group": "방송통신기사",
@@ -626,19 +834,6 @@
       }
     },
     {
-      "path": "plans/2027/topik-pbt/round-111.json",
-      "title": "한국어능력시험(TOPIK) PBT 2027년 제111회",
-      "group": "한국어능력시험(TOPIK) PBT",
-      "area": "능력검정·학력",
-      "about": "접수 1/26~2/1 · 필기 4/11",
-      "due": "2027-04-11",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
       "path": "plans/2027/computerized-accounting-1/04-practical.json",
       "title": "전산회계운용사 1급 2027년 4월 실기",
       "group": "전산회계운용사 1급",
@@ -658,45 +853,6 @@
       "area": "국가기술자격",
       "about": "필기 접수 1/18~1/21 · 필기 2/12~3/2 · 실기 4/18",
       "due": "2027-04-18",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/railway-traffic-controller/round-2.json",
-      "title": "철도교통 관제자격증명 2027년 제2차",
-      "group": "철도교통 관제자격증명",
-      "area": "국가전문자격",
-      "about": "학과 접수 2/3~2/4 · 학과 2/15 · 실기 3/3~4/18",
-      "due": "2027-04-18",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/train-driver-license/round-2.json",
-      "title": "철도차량 운전면허 2027년 제2차",
-      "group": "철도차량 운전면허",
-      "area": "국가전문자격",
-      "about": "필기 접수 2/3~2/4 · 필기 2/15 · 기능 3/3~4/18",
-      "due": "2027-04-18",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/heritage-repair-craftsman/round-1.json",
-      "title": "국가유산수리기능자 2027년 제1회",
-      "group": "국가유산수리기능자",
-      "area": "국가전문자격",
-      "about": "접수 2/15~2/19 · 시험 4/10~4/20",
-      "due": "2027-04-20",
       "category": {
         "name": "시험",
         "icon": "pencil",
@@ -834,51 +990,12 @@
       }
     },
     {
-      "path": "plans/2027/topik-pbt/round-112.json",
-      "title": "한국어능력시험(TOPIK) PBT 2027년 제112회",
-      "group": "한국어능력시험(TOPIK) PBT",
-      "area": "능력검정·학력",
-      "about": "접수 3/9~3/15 · 필기 5/16",
-      "due": "2027-05-16",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
       "path": "plans/2027/projection-craftsman/round-1.json",
       "title": "영사기능사 2027년 제1회",
       "group": "영사기능사",
       "area": "국가기술자격",
       "about": "필기 접수 2/10~2/19 · 필기 3/20 · 실기 5/14~5/21",
       "due": "2027-05-21",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/self-study-degree/stage-2.json",
-      "title": "독학학위제 2027년 2과정(전공기초과정)",
-      "group": "독학학위제",
-      "area": "능력검정·학력",
-      "about": "접수 4/13~4/20 · 필기 5/22",
-      "due": "2027-05-22",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/korean-history/round-83.json",
-      "title": "한국사능력검정시험 제83회",
-      "group": "한국사능력검정시험",
-      "area": "능력검정·학력",
-      "about": "심화·기본 · 접수 4/20~4/27 · 시험 5/23",
-      "due": "2027-05-23",
       "category": {
         "name": "시험",
         "icon": "pencil",
@@ -912,64 +1029,12 @@
       }
     },
     {
-      "path": "plans/2027/national-grade-9/exam.json",
-      "title": "국가직 9급 공채 2027년",
-      "group": "국가직 9급 공채",
-      "area": "공무원",
-      "about": "접수 1/25~1/29 · 필기 3/27 · 면접 5/27~6/1",
-      "due": "2027-06-01",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/assembly-grade-8/exam.json",
-      "title": "국회 8급 공채 2027년",
-      "group": "국회 8급 공채",
-      "area": "공무원",
-      "about": "접수 2/15~2/22 · 필기 4/3 · 면접 5/31~6/2",
-      "due": "2027-06-02",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/court-administration-exam/exam.json",
-      "title": "법원행정고등고시 2027년",
-      "group": "법원행정고등고시",
-      "area": "공무원",
-      "about": "접수 3/3~3/9 · 2차 4/23~4/24 · 인성검사 5/27 · 면접 6/2",
-      "due": "2027-06-02",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
       "path": "plans/2027/service-experience-design/round-8.json",
       "title": "서비스·경험디자인기사 2027년 제8회",
       "group": "서비스·경험디자인기사",
       "area": "국가기술자격",
       "about": "필기 접수 2/22~2/26 · 필기 3/20 · 실기 6/5",
       "due": "2027-06-05",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/customs-broker/round-44.json",
-      "title": "관세사 2027년 제44회",
-      "group": "관세사",
-      "area": "국가전문자격",
-      "about": "1차 접수 2/1~2/5 · 1차 3/13 · 2차 6/12",
-      "due": "2027-06-12",
       "category": {
         "name": "시험",
         "icon": "pencil",
@@ -990,116 +1055,12 @@
       }
     },
     {
-      "path": "plans/2027/topik-ibt/round-19.json",
-      "title": "한국어능력시험(TOPIK) IBT 2027년 제19회",
-      "group": "한국어능력시험(TOPIK) IBT",
-      "area": "능력검정·학력",
-      "about": "접수 4/6~4/12 · 필기 6/12",
-      "due": "2027-06-12",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/topik-speaking/round-14.json",
-      "title": "한국어능력시험(TOPIK) 말하기 2027년 제14회",
-      "group": "한국어능력시험(TOPIK) 말하기",
-      "area": "능력검정·학력",
-      "about": "접수 4/6~4/12 · 말하기 6/12",
-      "due": "2027-06-12",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/water-treatment-operator/round-42.json",
-      "title": "정수시설운영관리사 2027년 제42회",
-      "group": "정수시설운영관리사",
-      "area": "국가전문자격",
-      "about": "접수 5/10~5/14 · 1·2차 6/12",
-      "due": "2027-06-12",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
       "path": "plans/2027/craftsman/round-2.json",
       "title": "기능사 2027년 제2회",
       "group": "기능사",
       "area": "국가기술자격",
       "about": "필기 접수 3/15~3/19 · 필기 4/3~4/8 · 실기 필답형 5/29 · 실기 5/29~6/13",
       "due": "2027-06-13",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/auctioneer/round-25.json",
-      "title": "경매사 2027년 제25회",
-      "group": "경매사",
-      "area": "국가전문자격",
-      "about": "1차 접수 2/1~2/5 · 1차 3/6 · 2차 6/19",
-      "due": "2027-06-19",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/franchise-broker/round-25.json",
-      "title": "가맹거래사 2027년 제25회",
-      "group": "가맹거래사",
-      "area": "국가전문자격",
-      "about": "1차 접수 1/25~1/29 · 1차 3/6 · 2차 6/19",
-      "due": "2027-06-19",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/local-grade-9/exam.json",
-      "title": "지방직 9급 공채 2027년",
-      "group": "지방직 9급 공채",
-      "area": "공무원",
-      "about": "접수 3/22~3/26 · 필기 6/19",
-      "due": "2027-06-19",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/seoul-local-official/round-1.json",
-      "title": "서울시 지방공무원 2027년 제1회 (8·9급)",
-      "group": "서울시 지방공무원",
-      "area": "공무원",
-      "about": "접수 3/22~3/26 · 필기 6/19",
-      "due": "2027-06-19",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/train-driver-license/round-3.json",
-      "title": "철도차량 운전면허 2027년 제3차",
-      "group": "철도차량 운전면허",
-      "area": "국가전문자격",
-      "about": "필기 접수 4/6~4/7 · 필기 4/15~4/16 · 기능 4/28~6/20",
-      "due": "2027-06-20",
       "category": {
         "name": "시험",
         "icon": "pencil",
@@ -1133,37 +1094,11 @@
       }
     },
     {
-      "path": "plans/2027/certified-public-accountant/round-62.json",
-      "title": "공인회계사 2027년 제62회",
-      "group": "공인회계사",
-      "area": "국가전문자격",
-      "about": "1차 접수 1/7~1/19 · 1차 2/28 · 2차 6/26~6/27",
-      "due": "2027-06-27",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
       "path": "plans/2027/business-data-visualization/07-written.json",
       "title": "경영정보시각화능력 2027년 7월 필기",
       "group": "경영정보시각화능력",
       "area": "국가기술자격",
       "about": "필기 7/3",
-      "due": "2027-07-03",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/property-appraiser/round-38.json",
-      "title": "감정평가사 2027년 제38회",
-      "group": "감정평가사",
-      "area": "국가전문자격",
-      "about": "1차 접수 2/1~2/5 · 1차 4/3 · 2차 7/3",
       "due": "2027-07-03",
       "category": {
         "name": "시험",
@@ -1185,63 +1120,11 @@
       }
     },
     {
-      "path": "plans/2027/topik-pbt/round-113.json",
-      "title": "한국어능력시험(TOPIK) PBT 2027년 제113회",
-      "group": "한국어능력시험(TOPIK) PBT",
-      "area": "능력검정·학력",
-      "about": "접수 4/20~4/26 · 필기 7/4",
-      "due": "2027-07-04",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/heritage-repair-craftsman/round-2.json",
-      "title": "국가유산수리기능자 2027년 제2회",
-      "group": "국가유산수리기능자",
-      "area": "국가전문자격",
-      "about": "접수 5/10~5/14 · 시험 6/24~7/8",
-      "due": "2027-07-08",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/agricultural-quality-manager/round-24.json",
-      "title": "농산물품질관리사 2027년 제24회",
-      "group": "농산물품질관리사",
-      "area": "국가전문자격",
-      "about": "1차 접수 2/22~2/26 · 1차 4/3 · 2차 7/10",
-      "due": "2027-07-10",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
       "path": "plans/2027/engineer-information-processing/round-2.json",
       "title": "정보처리기사 2027년 제2회",
       "group": "정보처리기사",
       "area": "국가기술자격",
       "about": "필기 접수 4/12~4/15 · 필기 5/7~5/26 · 실기 7/10",
-      "due": "2027-07-10",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/psat/basic.json",
-      "title": "공직적격성평가(PSAT) 2027년 기본",
-      "group": "공직적격성평가(PSAT)",
-      "area": "공무원",
-      "about": "접수 5/17~5/21 · 필기 7/10",
       "due": "2027-07-10",
       "category": {
         "name": "시험",
@@ -1269,71 +1152,6 @@
       "area": "국가기술자격",
       "about": "필기 접수 3/15~3/19 · 필기 4/18 · 면접 7/15",
       "due": "2027-07-15",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/management-consultant/round-42.json",
-      "title": "경영지도사 2027년 제42회",
-      "group": "경영지도사",
-      "area": "국가전문자격",
-      "about": "1차 접수 3/8~3/12 · 1차 4/10 · 2차 7/17",
-      "due": "2027-07-17",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/technology-consultant/round-42.json",
-      "title": "기술지도사 2027년 제42회",
-      "group": "기술지도사",
-      "area": "국가전문자격",
-      "about": "1차 접수 3/8~3/12 · 1차 4/10 · 2차 7/17",
-      "due": "2027-07-17",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/railway-traffic-controller/round-4.json",
-      "title": "철도교통 관제자격증명 2027년 제4차",
-      "group": "철도교통 관제자격증명",
-      "area": "국가전문자격",
-      "about": "학과 접수 5/11~5/12 · 학과 5/20 · 실기 6/2~7/18",
-      "due": "2027-07-18",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/train-driver-license/round-4.json",
-      "title": "철도차량 운전면허 2027년 제4차",
-      "group": "철도차량 운전면허",
-      "area": "국가전문자격",
-      "about": "필기 접수 5/11~5/12 · 필기 5/20 · 기능 6/2~7/18",
-      "due": "2027-07-18",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/heritage-repair-engineer/round-45.json",
-      "title": "국가유산수리기술자 2027년 제45회",
-      "group": "국가유산수리기술자",
-      "area": "국가전문자격",
-      "about": "1차 접수 2/22~2/26 · 1차 3/27 · 2차 7/24",
-      "due": "2027-07-24",
       "category": {
         "name": "시험",
         "icon": "pencil",
@@ -1393,51 +1211,12 @@
       }
     },
     {
-      "path": "plans/2027/tax-accountant/round-64.json",
-      "title": "세무사 2027년 제64회",
-      "group": "세무사",
-      "area": "국가전문자격",
-      "about": "1차 접수 3/22~3/26 · 1차 4/24 · 2차 7/24",
-      "due": "2027-07-24",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
       "path": "plans/2027/engineer/round-2.json",
       "title": "기사·산업기사 2027년 제2회",
       "group": "기사·산업기사",
       "area": "국가기술자격",
       "about": "필기 접수 4/12~4/15 · 필기 5/7~5/26 · 실기 필답형 7/10 · 실기 7/10~7/28",
       "due": "2027-07-28",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/legislative-exam/exam.json",
-      "title": "입법고시 2027년",
-      "group": "입법고시",
-      "area": "공무원",
-      "about": "접수 1/11~1/18 · 1차 2/20 · 2차 5/18~5/21 · 면접 7/27~7/28",
-      "due": "2027-07-28",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/patent-attorney/round-64.json",
-      "title": "변리사 2027년 제64회",
-      "group": "변리사",
-      "area": "국가전문자격",
-      "about": "1차 접수 1/11~1/15 · 1차 2/27 · 2차 7/30~7/31",
-      "due": "2027-07-31",
       "category": {
         "name": "시험",
         "icon": "pencil",
@@ -1497,168 +1276,12 @@
       }
     },
     {
-      "path": "plans/2027/korean-history/round-84.json",
-      "title": "한국사능력검정시험 제84회",
-      "group": "한국사능력검정시험",
-      "area": "능력검정·학력",
-      "about": "심화·기본 · 접수 7/6~7/13 · 시험 8/7",
-      "due": "2027-08-07",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/logistics-manager/round-31.json",
-      "title": "물류관리사 2027년 제31회",
-      "group": "물류관리사",
-      "area": "국가전문자격",
-      "about": "접수 6/21~6/25 · 시험 8/7",
-      "due": "2027-08-07",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/crop-loss-assessor/round-13.json",
-      "title": "손해평가사 2027년 제13회",
-      "group": "손해평가사",
-      "area": "국가전문자격",
-      "about": "1차 접수 4/5~4/9 · 1차 5/8 · 2차 8/14",
-      "due": "2027-08-14",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/cargo-measurer/exam.json",
-      "title": "검량사 2027년",
-      "group": "검량사",
-      "area": "국가전문자격",
-      "about": "접수 4/19~4/22 · 1차 5/29 · 2차 8/20",
-      "due": "2027-08-20",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/cargo-surveyor/exam.json",
-      "title": "감정사 2027년",
-      "group": "감정사",
-      "area": "국가전문자격",
-      "about": "접수 4/19~4/22 · 1차 5/29 · 2차 8/20",
-      "due": "2027-08-20",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/cargo-tallyman/exam.json",
-      "title": "검수사 2027년",
-      "group": "검수사",
-      "area": "국가전문자격",
-      "about": "접수 4/19~4/22 · 1차 5/29 · 2차 8/20",
-      "due": "2027-08-20",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
       "path": "plans/2027/professional-engineer/round-142.json",
       "title": "기술사 2027년 제142회",
       "group": "기술사",
       "area": "국가기술자격",
       "about": "필기 접수 4/5~4/8 · 필기 5/22 · 면접 8/7~8/20",
       "due": "2027-08-20",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/youth-instructor-1/round-35.json",
-      "title": "청소년지도사 1급 2027년 제35회",
-      "group": "청소년지도사 1급",
-      "area": "국가전문자격",
-      "about": "접수 6/28~7/2 · 시험 8/21",
-      "due": "2027-08-21",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/self-study-degree/stage-3.json",
-      "title": "독학학위제 2027년 3과정(전공심화과정)",
-      "group": "독학학위제",
-      "area": "능력검정·학력",
-      "about": "접수 7/6~7/13 · 필기 8/22",
-      "due": "2027-08-22",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/topik-ibt/round-20.json",
-      "title": "한국어능력시험(TOPIK) IBT 2027년 제20회",
-      "group": "한국어능력시험(TOPIK) IBT",
-      "area": "능력검정·학력",
-      "about": "접수 7/6~7/12 · 필기 8/28",
-      "due": "2027-08-28",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/fire-facility-manager/round-27.json",
-      "title": "소방시설관리사 2027년 제27회",
-      "group": "소방시설관리사",
-      "area": "국가전문자격",
-      "about": "1차 접수 3/29~4/2 · 1차 5/1 · 2차 9/4",
-      "due": "2027-09-04",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/industrial-health-instructor/round-17.json",
-      "title": "산업보건지도사 2027년 제17회",
-      "group": "산업보건지도사",
-      "area": "국가전문자격",
-      "about": "1차 접수 2/15~2/19 · 1차 3/20 · 2차 6/5 · 3차 9/1~9/4",
-      "due": "2027-09-04",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/industrial-safety-instructor/round-17.json",
-      "title": "산업안전지도사 2027년 제17회",
-      "group": "산업안전지도사",
-      "area": "국가전문자격",
-      "about": "1차 접수 2/15~2/19 · 1차 3/20 · 2차 6/5 · 3차 9/1~9/4",
-      "due": "2027-09-04",
       "category": {
         "name": "시험",
         "icon": "pencil",
@@ -1757,89 +1380,11 @@
       }
     },
     {
-      "path": "plans/2027/fishery-quality-manager/round-13.json",
-      "title": "수산물품질관리사 2027년 제13회",
-      "group": "수산물품질관리사",
-      "area": "국가전문자격",
-      "about": "1차 접수 3/29~4/2 · 1차 5/8 · 2차 9/25",
-      "due": "2027-09-25",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/housing-manager/round-30.json",
-      "title": "주택관리사보 2027년 제30회",
-      "group": "주택관리사보",
-      "area": "국가전문자격",
-      "about": "1차 접수 5/10~5/14 · 1차 6/26 · 2차 9/25",
-      "due": "2027-09-25",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/train-driver-license/round-5.json",
-      "title": "철도차량 운전면허 2027년 제5차",
-      "group": "철도차량 운전면허",
-      "area": "국가전문자격",
-      "about": "필기 접수 7/6~7/7 · 필기 7/15~7/16 · 기능 7/28~9/26",
-      "due": "2027-09-26",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/nursing-assistant/second-half.json",
-      "title": "간호조무사 국가시험 2027년 하반기",
-      "group": "간호조무사 국가시험",
-      "area": "보건의료",
-      "about": "접수 7/20~8/6 · 필기 9/18~9/27",
-      "due": "2027-09-27",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/administrative-agent/round-15.json",
-      "title": "행정사 2027년 제15회",
-      "group": "행정사",
-      "area": "국가전문자격",
-      "about": "1차 접수 4/12~4/16 · 1차 5/29 · 2차 10/2",
-      "due": "2027-10-02",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
       "path": "plans/2027/business-data-visualization/10-written.json",
       "title": "경영정보시각화능력 2027년 10월 필기",
       "group": "경영정보시각화능력",
       "area": "국가기술자격",
       "about": "필기 10/2",
-      "due": "2027-10-02",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/water-treatment-operator/round-43.json",
-      "title": "정수시설운영관리사 2027년 제43회",
-      "group": "정수시설운영관리사",
-      "area": "국가전문자격",
-      "about": "접수 8/30~9/3 · 1·2차 10/2",
       "due": "2027-10-02",
       "category": {
         "name": "시험",
@@ -1874,116 +1419,12 @@
       }
     },
     {
-      "path": "plans/2027/korean-history/round-85.json",
-      "title": "한국사능력검정시험 제85회",
-      "group": "한국사능력검정시험",
-      "area": "능력검정·학력",
-      "about": "심화 · 접수 9/6~9/13 · 시험 10/16",
-      "due": "2027-10-16",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/local-grade-7/exam.json",
-      "title": "지방직 7급 공채 2027년",
-      "group": "지방직 7급 공채",
-      "area": "공무원",
-      "about": "접수 7/12~7/16 · 필기 10/16",
-      "due": "2027-10-16",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/seoul-local-official/round-2.json",
-      "title": "서울시 지방공무원 2027년 제2회 (7급·연구·지도직)",
-      "group": "서울시 지방공무원",
-      "area": "공무원",
-      "about": "접수 7/12~7/16 · 필기 10/16",
-      "due": "2027-10-16",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
       "path": "plans/2027/information-communication-professional/round-2.json",
       "title": "정보통신기술사 2027년 제2회",
       "group": "정보통신기술사",
       "area": "국가기술자격",
       "about": "필기 접수 6/28~7/1 · 필기 8/7 · 면접 10/16~10/17",
       "due": "2027-10-17",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/railway-traffic-controller/round-6.json",
-      "title": "철도교통 관제자격증명 2027년 제6차",
-      "group": "철도교통 관제자격증명",
-      "area": "국가전문자격",
-      "about": "학과 접수 8/3~8/4 · 학과 8/12 · 실기 8/25~10/17",
-      "due": "2027-10-17",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/topik-pbt/round-114.json",
-      "title": "한국어능력시험(TOPIK) PBT 2027년 제114회",
-      "group": "한국어능력시험(TOPIK) PBT",
-      "area": "능력검정·학력",
-      "about": "접수 8/3~8/9 · 필기 10/17",
-      "due": "2027-10-17",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/train-driver-license/round-6.json",
-      "title": "철도차량 운전면허 2027년 제6차",
-      "group": "철도차량 운전면허",
-      "area": "국가전문자격",
-      "about": "필기 접수 8/3~8/4 · 필기 8/12 · 기능 8/25~10/17",
-      "due": "2027-10-17",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/assembly-grade-9/exam.json",
-      "title": "국회 9급 공채 2027년",
-      "group": "국회 9급 공채",
-      "area": "공무원",
-      "about": "접수 6/18~6/25 · 필기 8/28 · 실기 10/5~10/8 · 면접 10/19~10/22",
-      "due": "2027-10-22",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/national-grade-5-admin/exam.json",
-      "title": "국가직 5급 공채(행정) 2027년",
-      "group": "국가직 5급 공채(행정)",
-      "area": "공무원",
-      "about": "접수 3/4~3/8 · 2차 7/13~7/17 · 면접 10/21~10/22",
-      "due": "2027-10-22",
       "category": {
         "name": "시험",
         "icon": "pencil",
@@ -2017,77 +1458,12 @@
       }
     },
     {
-      "path": "plans/2027/national-grade-5-tech/exam.json",
-      "title": "국가직 5급 공채(과학기술) 2027년",
-      "group": "국가직 5급 공채(과학기술)",
-      "area": "공무원",
-      "about": "접수 3/4~3/8 · 2차 7/20~7/23 · 면접 10/23",
-      "due": "2027-10-23",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/topik-ibt/round-21.json",
-      "title": "한국어능력시험(TOPIK) IBT 2027년 제21회",
-      "group": "한국어능력시험(TOPIK) IBT",
-      "area": "능력검정·학력",
-      "about": "접수 8/17~8/23 · 필기 10/23",
-      "due": "2027-10-23",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/topik-speaking/round-15.json",
-      "title": "한국어능력시험(TOPIK) 말하기 2027년 제15회",
-      "group": "한국어능력시험(TOPIK) 말하기",
-      "area": "능력검정·학력",
-      "about": "접수 8/17~8/23 · 말하기 10/23",
-      "due": "2027-10-23",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
       "path": "plans/2027/drilling-craftsman/round-1.json",
       "title": "시추기능사 2027년 제1회",
       "group": "시추기능사",
       "area": "국가기술자격",
       "about": "필기 접수 6/28~7/2 · 필기 8/21 · 실기 10/9~10/24",
       "due": "2027-10-24",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/diplomat-candidate/exam.json",
-      "title": "외교관후보자 선발시험 2027년",
-      "group": "외교관후보자 선발시험",
-      "area": "공무원",
-      "about": "접수 3/4~3/8 · 2차 7/13~7/17 · 면접 10/25",
-      "due": "2027-10-25",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/real-estate-agent/round-38.json",
-      "title": "공인중개사 2027년 제38회",
-      "group": "공인중개사",
-      "area": "국가전문자격",
-      "about": "접수 8/2~8/6 · 1·2차 10/30",
-      "due": "2027-10-30",
       "category": {
         "name": "시험",
         "icon": "pencil",
@@ -2113,19 +1489,6 @@
       "group": "전파전자통신기사",
       "area": "국가기술자격",
       "about": "필기 접수 8/30~9/2 · 필기 9/13~10/8 · 실기 10/30~10/31",
-      "due": "2027-10-31",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/self-study-degree/stage-4.json",
-      "title": "독학학위제 2027년 4과정(학위취득 종합시험)",
-      "group": "독학학위제",
-      "area": "능력검정·학력",
-      "about": "접수 9/21~9/28 · 필기 10/31",
       "due": "2027-10-31",
       "category": {
         "name": "시험",
@@ -2160,38 +1523,12 @@
       }
     },
     {
-      "path": "plans/2027/korean-teaching-proficiency/round-22.json",
-      "title": "한국어교육능력검정시험 2027년 제22회",
-      "group": "한국어교육능력검정시험",
-      "area": "국가전문자격",
-      "about": "1차 접수 7/5~7/9 · 1차 8/14 · 2차 11/6",
-      "due": "2027-11-06",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
       "path": "plans/2027/resource-management-professional/round-1.json",
       "title": "자원관리기술사 2027년 제1회",
       "group": "자원관리기술사",
       "area": "국가기술자격",
       "about": "필기 접수 7/19~7/23 · 필기 9/4 · 실기 11/6",
       "due": "2027-11-06",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/associate-curator/round-28.json",
-      "title": "박물관 및 미술관 준학예사 2027년 제28회",
-      "group": "박물관 및 미술관 준학예사",
-      "area": "국가전문자격",
-      "about": "접수 10/25~10/29 · 시험 11/13",
-      "due": "2027-11-13",
       "category": {
         "name": "시험",
         "icon": "pencil",
@@ -2290,45 +1627,6 @@
       }
     },
     {
-      "path": "plans/2027/topik-pbt/round-115.json",
-      "title": "한국어능력시험(TOPIK) PBT 2027년 제115회",
-      "group": "한국어능력시험(TOPIK) PBT",
-      "area": "능력검정·학력",
-      "about": "접수 8/31~9/6 · 필기 11/14",
-      "due": "2027-11-14",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/tourist-interpreter-guide/exam.json",
-      "title": "관광통역안내사 2027년",
-      "group": "관광통역안내사",
-      "area": "국가전문자격",
-      "about": "접수 7/5~7/9 · 1차 9/4 · 2차 11/13~11/14",
-      "due": "2027-11-14",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/csat/exam.json",
-      "title": "대학수학능력시험 2028학년도",
-      "group": "대학수학능력시험",
-      "area": "능력검정·학력",
-      "about": "접수 미공고 · 필기 11/18",
-      "due": "2027-11-18",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
       "path": "plans/2027/engineer/round-3.json",
       "title": "기사·산업기사 2027년 제3회",
       "group": "기사·산업기사",
@@ -2355,76 +1653,11 @@
       }
     },
     {
-      "path": "plans/2027/security-instructor/round-29.json",
-      "title": "경비지도사 2027년 제29회",
-      "group": "경비지도사",
-      "area": "국가전문자격",
-      "about": "접수 9/6~9/10 · 1·2차 11/20",
-      "due": "2027-11-20",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/labor-attorney/round-36.json",
-      "title": "공인노무사 2027년 제36회",
-      "group": "공인노무사",
-      "area": "국가전문자격",
-      "about": "1차 접수 3/29~4/1 · 1차 5/15 · 2차 8/28~8/29 · 3차 11/26",
-      "due": "2027-11-26",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
       "path": "plans/2027/big-data-analysis-engineer/round-15.json",
       "title": "빅데이터분석기사 2027년 제15회",
       "group": "빅데이터분석기사",
       "area": "국가기술자격",
       "about": "필기 접수 8/2~8/6 · 필기 9/4 · 실기 11/27",
-      "due": "2027-11-27",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/korean-history/round-86.json",
-      "title": "한국사능력검정시험 제86회",
-      "group": "한국사능력검정시험",
-      "area": "능력검정·학력",
-      "about": "심화 · 접수 11/2~11/9 · 시험 11/27",
-      "due": "2027-11-27",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/national-grade-7/exam.json",
-      "title": "국가직 7급 공채 2027년",
-      "group": "국가직 7급 공채",
-      "area": "공무원",
-      "about": "접수 7/12~7/16 · 2차 10/2 · 면접 11/24~11/27",
-      "due": "2027-11-27",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/topik-ibt/round-22.json",
-      "title": "한국어능력시험(TOPIK) IBT 2027년 제22회",
-      "group": "한국어능력시험(TOPIK) IBT",
-      "area": "능력검정·학력",
-      "about": "접수 9/21~9/27 · 필기 11/27",
       "due": "2027-11-27",
       "category": {
         "name": "시험",
@@ -2498,6 +1731,630 @@
       }
     },
     {
+      "path": "plans/2027/craftsman/round-4.json",
+      "title": "기능사 2027년 제4회",
+      "group": "기능사",
+      "area": "국가기술자격",
+      "about": "필기 접수 8/23~8/26 · 필기 9/21~9/25 · 실기 11/27~12/15 · 실기 필답형 11/28",
+      "due": "2027-12-15",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/professional-engineer/round-143.json",
+      "title": "기술사 2027년 제143회",
+      "group": "기술사",
+      "area": "국가기술자격",
+      "about": "필기 접수 7/12~7/15 · 필기 8/21 · 면접 12/4~12/17",
+      "due": "2027-12-17",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/bar-exam/round-16.json",
+      "title": "변호사시험 2027년 제16회",
+      "group": "변호사시험",
+      "area": "국가전문자격",
+      "about": "접수 마감 · 필기 1/12~1/16",
+      "due": "2027-01-16",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/social-worker-1/round-25.json",
+      "title": "사회복지사 1급 2027년 제25회",
+      "group": "사회복지사 1급",
+      "area": "국가전문자격",
+      "about": "정기 접수 마감 · 시험 1/16",
+      "due": "2027-01-16",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/water-treatment-operator/round-41.json",
+      "title": "정수시설운영관리사 2027년 제41회",
+      "group": "정수시설운영관리사",
+      "area": "국가전문자격",
+      "about": "접수 1/18~1/22 · 1·2차 2/20",
+      "due": "2027-02-20",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/architect/exam.json",
+      "title": "건축사 자격시험 2027년",
+      "group": "건축사 자격시험",
+      "area": "국가전문자격",
+      "about": "접수 1/6~1/13 · 필기 3/6",
+      "due": "2027-03-06",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/train-driver-license/round-1.json",
+      "title": "철도차량 운전면허 2027년 제1차",
+      "group": "철도차량 운전면허",
+      "area": "국가전문자격",
+      "about": "필기 접수 1/19~1/20 · 필기 1/28~1/29 · 기능 2/15~4/4",
+      "due": "2027-04-04",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/railway-traffic-controller/round-2.json",
+      "title": "철도교통 관제자격증명 2027년 제2차",
+      "group": "철도교통 관제자격증명",
+      "area": "국가전문자격",
+      "about": "학과 접수 2/3~2/4 · 학과 2/15 · 실기 3/3~4/18",
+      "due": "2027-04-18",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/train-driver-license/round-2.json",
+      "title": "철도차량 운전면허 2027년 제2차",
+      "group": "철도차량 운전면허",
+      "area": "국가전문자격",
+      "about": "필기 접수 2/3~2/4 · 필기 2/15 · 기능 3/3~4/18",
+      "due": "2027-04-18",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/heritage-repair-craftsman/round-1.json",
+      "title": "국가유산수리기능자 2027년 제1회",
+      "group": "국가유산수리기능자",
+      "area": "국가전문자격",
+      "about": "접수 2/15~2/19 · 시험 4/10~4/20",
+      "due": "2027-04-20",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/customs-broker/round-44.json",
+      "title": "관세사 2027년 제44회",
+      "group": "관세사",
+      "area": "국가전문자격",
+      "about": "1차 접수 2/1~2/5 · 1차 3/13 · 2차 6/12",
+      "due": "2027-06-12",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/water-treatment-operator/round-42.json",
+      "title": "정수시설운영관리사 2027년 제42회",
+      "group": "정수시설운영관리사",
+      "area": "국가전문자격",
+      "about": "접수 5/10~5/14 · 1·2차 6/12",
+      "due": "2027-06-12",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/auctioneer/round-25.json",
+      "title": "경매사 2027년 제25회",
+      "group": "경매사",
+      "area": "국가전문자격",
+      "about": "1차 접수 2/1~2/5 · 1차 3/6 · 2차 6/19",
+      "due": "2027-06-19",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/franchise-broker/round-25.json",
+      "title": "가맹거래사 2027년 제25회",
+      "group": "가맹거래사",
+      "area": "국가전문자격",
+      "about": "1차 접수 1/25~1/29 · 1차 3/6 · 2차 6/19",
+      "due": "2027-06-19",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/train-driver-license/round-3.json",
+      "title": "철도차량 운전면허 2027년 제3차",
+      "group": "철도차량 운전면허",
+      "area": "국가전문자격",
+      "about": "필기 접수 4/6~4/7 · 필기 4/15~4/16 · 기능 4/28~6/20",
+      "due": "2027-06-20",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/certified-public-accountant/round-62.json",
+      "title": "공인회계사 2027년 제62회",
+      "group": "공인회계사",
+      "area": "국가전문자격",
+      "about": "1차 접수 1/7~1/19 · 1차 2/28 · 2차 6/26~6/27",
+      "due": "2027-06-27",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/property-appraiser/round-38.json",
+      "title": "감정평가사 2027년 제38회",
+      "group": "감정평가사",
+      "area": "국가전문자격",
+      "about": "1차 접수 2/1~2/5 · 1차 4/3 · 2차 7/3",
+      "due": "2027-07-03",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/heritage-repair-craftsman/round-2.json",
+      "title": "국가유산수리기능자 2027년 제2회",
+      "group": "국가유산수리기능자",
+      "area": "국가전문자격",
+      "about": "접수 5/10~5/14 · 시험 6/24~7/8",
+      "due": "2027-07-08",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/agricultural-quality-manager/round-24.json",
+      "title": "농산물품질관리사 2027년 제24회",
+      "group": "농산물품질관리사",
+      "area": "국가전문자격",
+      "about": "1차 접수 2/22~2/26 · 1차 4/3 · 2차 7/10",
+      "due": "2027-07-10",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/management-consultant/round-42.json",
+      "title": "경영지도사 2027년 제42회",
+      "group": "경영지도사",
+      "area": "국가전문자격",
+      "about": "1차 접수 3/8~3/12 · 1차 4/10 · 2차 7/17",
+      "due": "2027-07-17",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/technology-consultant/round-42.json",
+      "title": "기술지도사 2027년 제42회",
+      "group": "기술지도사",
+      "area": "국가전문자격",
+      "about": "1차 접수 3/8~3/12 · 1차 4/10 · 2차 7/17",
+      "due": "2027-07-17",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/railway-traffic-controller/round-4.json",
+      "title": "철도교통 관제자격증명 2027년 제4차",
+      "group": "철도교통 관제자격증명",
+      "area": "국가전문자격",
+      "about": "학과 접수 5/11~5/12 · 학과 5/20 · 실기 6/2~7/18",
+      "due": "2027-07-18",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/train-driver-license/round-4.json",
+      "title": "철도차량 운전면허 2027년 제4차",
+      "group": "철도차량 운전면허",
+      "area": "국가전문자격",
+      "about": "필기 접수 5/11~5/12 · 필기 5/20 · 기능 6/2~7/18",
+      "due": "2027-07-18",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/heritage-repair-engineer/round-45.json",
+      "title": "국가유산수리기술자 2027년 제45회",
+      "group": "국가유산수리기술자",
+      "area": "국가전문자격",
+      "about": "1차 접수 2/22~2/26 · 1차 3/27 · 2차 7/24",
+      "due": "2027-07-24",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/tax-accountant/round-64.json",
+      "title": "세무사 2027년 제64회",
+      "group": "세무사",
+      "area": "국가전문자격",
+      "about": "1차 접수 3/22~3/26 · 1차 4/24 · 2차 7/24",
+      "due": "2027-07-24",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/patent-attorney/round-64.json",
+      "title": "변리사 2027년 제64회",
+      "group": "변리사",
+      "area": "국가전문자격",
+      "about": "1차 접수 1/11~1/15 · 1차 2/27 · 2차 7/30~7/31",
+      "due": "2027-07-31",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/logistics-manager/round-31.json",
+      "title": "물류관리사 2027년 제31회",
+      "group": "물류관리사",
+      "area": "국가전문자격",
+      "about": "접수 6/21~6/25 · 시험 8/7",
+      "due": "2027-08-07",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/crop-loss-assessor/round-13.json",
+      "title": "손해평가사 2027년 제13회",
+      "group": "손해평가사",
+      "area": "국가전문자격",
+      "about": "1차 접수 4/5~4/9 · 1차 5/8 · 2차 8/14",
+      "due": "2027-08-14",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/cargo-measurer/exam.json",
+      "title": "검량사 2027년",
+      "group": "검량사",
+      "area": "국가전문자격",
+      "about": "접수 4/19~4/22 · 1차 5/29 · 2차 8/20",
+      "due": "2027-08-20",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/cargo-surveyor/exam.json",
+      "title": "감정사 2027년",
+      "group": "감정사",
+      "area": "국가전문자격",
+      "about": "접수 4/19~4/22 · 1차 5/29 · 2차 8/20",
+      "due": "2027-08-20",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/cargo-tallyman/exam.json",
+      "title": "검수사 2027년",
+      "group": "검수사",
+      "area": "국가전문자격",
+      "about": "접수 4/19~4/22 · 1차 5/29 · 2차 8/20",
+      "due": "2027-08-20",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/youth-instructor-1/round-35.json",
+      "title": "청소년지도사 1급 2027년 제35회",
+      "group": "청소년지도사 1급",
+      "area": "국가전문자격",
+      "about": "접수 6/28~7/2 · 시험 8/21",
+      "due": "2027-08-21",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/fire-facility-manager/round-27.json",
+      "title": "소방시설관리사 2027년 제27회",
+      "group": "소방시설관리사",
+      "area": "국가전문자격",
+      "about": "1차 접수 3/29~4/2 · 1차 5/1 · 2차 9/4",
+      "due": "2027-09-04",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/industrial-health-instructor/round-17.json",
+      "title": "산업보건지도사 2027년 제17회",
+      "group": "산업보건지도사",
+      "area": "국가전문자격",
+      "about": "1차 접수 2/15~2/19 · 1차 3/20 · 2차 6/5 · 3차 9/1~9/4",
+      "due": "2027-09-04",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/industrial-safety-instructor/round-17.json",
+      "title": "산업안전지도사 2027년 제17회",
+      "group": "산업안전지도사",
+      "area": "국가전문자격",
+      "about": "1차 접수 2/15~2/19 · 1차 3/20 · 2차 6/5 · 3차 9/1~9/4",
+      "due": "2027-09-04",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/fishery-quality-manager/round-13.json",
+      "title": "수산물품질관리사 2027년 제13회",
+      "group": "수산물품질관리사",
+      "area": "국가전문자격",
+      "about": "1차 접수 3/29~4/2 · 1차 5/8 · 2차 9/25",
+      "due": "2027-09-25",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/housing-manager/round-30.json",
+      "title": "주택관리사보 2027년 제30회",
+      "group": "주택관리사보",
+      "area": "국가전문자격",
+      "about": "1차 접수 5/10~5/14 · 1차 6/26 · 2차 9/25",
+      "due": "2027-09-25",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/train-driver-license/round-5.json",
+      "title": "철도차량 운전면허 2027년 제5차",
+      "group": "철도차량 운전면허",
+      "area": "국가전문자격",
+      "about": "필기 접수 7/6~7/7 · 필기 7/15~7/16 · 기능 7/28~9/26",
+      "due": "2027-09-26",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/administrative-agent/round-15.json",
+      "title": "행정사 2027년 제15회",
+      "group": "행정사",
+      "area": "국가전문자격",
+      "about": "1차 접수 4/12~4/16 · 1차 5/29 · 2차 10/2",
+      "due": "2027-10-02",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/water-treatment-operator/round-43.json",
+      "title": "정수시설운영관리사 2027년 제43회",
+      "group": "정수시설운영관리사",
+      "area": "국가전문자격",
+      "about": "접수 8/30~9/3 · 1·2차 10/2",
+      "due": "2027-10-02",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/railway-traffic-controller/round-6.json",
+      "title": "철도교통 관제자격증명 2027년 제6차",
+      "group": "철도교통 관제자격증명",
+      "area": "국가전문자격",
+      "about": "학과 접수 8/3~8/4 · 학과 8/12 · 실기 8/25~10/17",
+      "due": "2027-10-17",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/train-driver-license/round-6.json",
+      "title": "철도차량 운전면허 2027년 제6차",
+      "group": "철도차량 운전면허",
+      "area": "국가전문자격",
+      "about": "필기 접수 8/3~8/4 · 필기 8/12 · 기능 8/25~10/17",
+      "due": "2027-10-17",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/real-estate-agent/round-38.json",
+      "title": "공인중개사 2027년 제38회",
+      "group": "공인중개사",
+      "area": "국가전문자격",
+      "about": "접수 8/2~8/6 · 1·2차 10/30",
+      "due": "2027-10-30",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/korean-teaching-proficiency/round-22.json",
+      "title": "한국어교육능력검정시험 2027년 제22회",
+      "group": "한국어교육능력검정시험",
+      "area": "국가전문자격",
+      "about": "1차 접수 7/5~7/9 · 1차 8/14 · 2차 11/6",
+      "due": "2027-11-06",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/associate-curator/round-28.json",
+      "title": "박물관 및 미술관 준학예사 2027년 제28회",
+      "group": "박물관 및 미술관 준학예사",
+      "area": "국가전문자격",
+      "about": "접수 10/25~10/29 · 시험 11/13",
+      "due": "2027-11-13",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/tourist-interpreter-guide/exam.json",
+      "title": "관광통역안내사 2027년",
+      "group": "관광통역안내사",
+      "area": "국가전문자격",
+      "about": "접수 7/5~7/9 · 1차 9/4 · 2차 11/13~11/14",
+      "due": "2027-11-14",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/security-instructor/round-29.json",
+      "title": "경비지도사 2027년 제29회",
+      "group": "경비지도사",
+      "area": "국가전문자격",
+      "about": "접수 9/6~9/10 · 1·2차 11/20",
+      "due": "2027-11-20",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/labor-attorney/round-36.json",
+      "title": "공인노무사 2027년 제36회",
+      "group": "공인노무사",
+      "area": "국가전문자격",
+      "about": "1차 접수 3/29~4/1 · 1차 5/15 · 2차 8/28~8/29 · 3차 11/26",
+      "due": "2027-11-26",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
       "path": "plans/2027/youth-counselor/round-26.json",
       "title": "청소년상담사 2027년 제26회",
       "group": "청소년상담사",
@@ -2550,32 +2407,6 @@
       }
     },
     {
-      "path": "plans/2027/craftsman/round-4.json",
-      "title": "기능사 2027년 제4회",
-      "group": "기능사",
-      "area": "국가기술자격",
-      "about": "필기 접수 8/23~8/26 · 필기 9/21~9/25 · 실기 11/27~12/15 · 실기 필답형 11/28",
-      "due": "2027-12-15",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
-      "path": "plans/2027/professional-engineer/round-143.json",
-      "title": "기술사 2027년 제143회",
-      "group": "기술사",
-      "area": "국가기술자격",
-      "about": "필기 접수 7/12~7/15 · 필기 8/21 · 면접 12/4~12/17",
-      "due": "2027-12-17",
-      "category": {
-        "name": "시험",
-        "icon": "pencil",
-        "color": 2
-      }
-    },
-    {
       "path": "plans/2027/train-driver-license/round-7.json",
       "title": "철도차량 운전면허 2027년 제7차",
       "group": "철도차량 운전면허",
@@ -2612,6 +2443,513 @@
         "name": "시험",
         "icon": "pencil",
         "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/fire-officer-candidate/round-33.json",
+      "title": "소방간부후보생 2027년 제33기",
+      "group": "소방간부후보생",
+      "area": "공무원",
+      "about": "접수 마감 · 필기 1/16 · 체력 2/11 · 면접 2/24~2/25",
+      "due": "2027-02-25",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/psat/advanced.json",
+      "title": "공직적격성평가(PSAT) 2027년 심화",
+      "group": "공직적격성평가(PSAT)",
+      "area": "공무원",
+      "about": "접수 1/18~1/22 · 필기 2/27",
+      "due": "2027-02-27",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/firefighter/exam.json",
+      "title": "소방공무원 공채 2027년",
+      "group": "소방공무원 공채",
+      "area": "공무원",
+      "about": "접수 2/1~2/5 · 필기 3/6",
+      "due": "2027-03-06",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/coast-guard-officer/round-1.json",
+      "title": "해양경찰 순경 공채 2027년 제1차",
+      "group": "해양경찰 순경 공채",
+      "area": "공무원",
+      "about": "접수 미공고 · 필기 3/13",
+      "due": "2027-03-13",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/police-officer/first-half.json",
+      "title": "경찰 순경 공채 2027년 상반기",
+      "group": "경찰 순경 공채",
+      "area": "공무원",
+      "about": "접수 미공고 · 필기 3/20",
+      "due": "2027-03-20",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/national-grade-9/exam.json",
+      "title": "국가직 9급 공채 2027년",
+      "group": "국가직 9급 공채",
+      "area": "공무원",
+      "about": "접수 1/25~1/29 · 필기 3/27 · 면접 5/27~6/1",
+      "due": "2027-06-01",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/assembly-grade-8/exam.json",
+      "title": "국회 8급 공채 2027년",
+      "group": "국회 8급 공채",
+      "area": "공무원",
+      "about": "접수 2/15~2/22 · 필기 4/3 · 면접 5/31~6/2",
+      "due": "2027-06-02",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/court-administration-exam/exam.json",
+      "title": "법원행정고등고시 2027년",
+      "group": "법원행정고등고시",
+      "area": "공무원",
+      "about": "접수 3/3~3/9 · 2차 4/23~4/24 · 인성검사 5/27 · 면접 6/2",
+      "due": "2027-06-02",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/local-grade-9/exam.json",
+      "title": "지방직 9급 공채 2027년",
+      "group": "지방직 9급 공채",
+      "area": "공무원",
+      "about": "접수 3/22~3/26 · 필기 6/19",
+      "due": "2027-06-19",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/seoul-local-official/round-1.json",
+      "title": "서울시 지방공무원 2027년 제1회 (8·9급)",
+      "group": "서울시 지방공무원",
+      "area": "공무원",
+      "about": "접수 3/22~3/26 · 필기 6/19",
+      "due": "2027-06-19",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/psat/basic.json",
+      "title": "공직적격성평가(PSAT) 2027년 기본",
+      "group": "공직적격성평가(PSAT)",
+      "area": "공무원",
+      "about": "접수 5/17~5/21 · 필기 7/10",
+      "due": "2027-07-10",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/legislative-exam/exam.json",
+      "title": "입법고시 2027년",
+      "group": "입법고시",
+      "area": "공무원",
+      "about": "접수 1/11~1/18 · 1차 2/20 · 2차 5/18~5/21 · 면접 7/27~7/28",
+      "due": "2027-07-28",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/local-grade-7/exam.json",
+      "title": "지방직 7급 공채 2027년",
+      "group": "지방직 7급 공채",
+      "area": "공무원",
+      "about": "접수 7/12~7/16 · 필기 10/16",
+      "due": "2027-10-16",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/seoul-local-official/round-2.json",
+      "title": "서울시 지방공무원 2027년 제2회 (7급·연구·지도직)",
+      "group": "서울시 지방공무원",
+      "area": "공무원",
+      "about": "접수 7/12~7/16 · 필기 10/16",
+      "due": "2027-10-16",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/assembly-grade-9/exam.json",
+      "title": "국회 9급 공채 2027년",
+      "group": "국회 9급 공채",
+      "area": "공무원",
+      "about": "접수 6/18~6/25 · 필기 8/28 · 실기 10/5~10/8 · 면접 10/19~10/22",
+      "due": "2027-10-22",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/national-grade-5-admin/exam.json",
+      "title": "국가직 5급 공채(행정) 2027년",
+      "group": "국가직 5급 공채(행정)",
+      "area": "공무원",
+      "about": "접수 3/4~3/8 · 2차 7/13~7/17 · 면접 10/21~10/22",
+      "due": "2027-10-22",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/national-grade-5-tech/exam.json",
+      "title": "국가직 5급 공채(과학기술) 2027년",
+      "group": "국가직 5급 공채(과학기술)",
+      "area": "공무원",
+      "about": "접수 3/4~3/8 · 2차 7/20~7/23 · 면접 10/23",
+      "due": "2027-10-23",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/diplomat-candidate/exam.json",
+      "title": "외교관후보자 선발시험 2027년",
+      "group": "외교관후보자 선발시험",
+      "area": "공무원",
+      "about": "접수 3/4~3/8 · 2차 7/13~7/17 · 면접 10/25",
+      "due": "2027-10-25",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/national-grade-7/exam.json",
+      "title": "국가직 7급 공채 2027년",
+      "group": "국가직 7급 공채",
+      "area": "공무원",
+      "about": "접수 7/12~7/16 · 2차 10/2 · 면접 11/24~11/27",
+      "due": "2027-11-27",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/herbal-pharmacist/round-28.json",
+      "title": "한약사 국가시험 2027년 제28회",
+      "group": "한약사 국가시험",
+      "area": "보건의료",
+      "about": "접수 마감 · 필기 1/6",
+      "due": "2027-01-06",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/physician/round-92.json",
+      "title": "의사 국가시험 2027년 제92회",
+      "group": "의사 국가시험",
+      "area": "보건의료",
+      "about": "접수 마감 · 필기 1/7~1/8",
+      "due": "2027-01-08",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/dentist/round-79.json",
+      "title": "치과의사 국가시험 2027년 제79회",
+      "group": "치과의사 국가시험",
+      "area": "보건의료",
+      "about": "접수 마감 · 필기 1/14",
+      "due": "2027-01-14",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/korean-medicine-doctor/round-82.json",
+      "title": "한의사 국가시험 2027년 제82회",
+      "group": "한의사 국가시험",
+      "area": "보건의료",
+      "about": "접수 마감 · 필기 1/15",
+      "due": "2027-01-15",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/midwife/round-38.json",
+      "title": "조산사 국가시험 2027년 제38회",
+      "group": "조산사 국가시험",
+      "area": "보건의료",
+      "about": "접수 마감 · 필기 1/15",
+      "due": "2027-01-15",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/pharmacist/round-78.json",
+      "title": "약사 국가시험 2027년 제78회",
+      "group": "약사 국가시험",
+      "area": "보건의료",
+      "about": "접수 마감 · 필기 1/21",
+      "due": "2027-01-21",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/nurse/round-67.json",
+      "title": "간호사 국가시험 2027년 제67회",
+      "group": "간호사 국가시험",
+      "area": "보건의료",
+      "about": "접수 마감 · 필기 1/22",
+      "due": "2027-01-22",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/health-educator/round-18.json",
+      "title": "보건교육사 국가시험 2027년 제18회",
+      "group": "보건교육사 국가시험",
+      "area": "보건의료",
+      "about": "접수 마감 · 필기 1/29",
+      "due": "2027-01-29",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/assistive-technology-practitioner/round-9.json",
+      "title": "보조공학사 국가시험 2027년 제9회",
+      "group": "보조공학사 국가시험",
+      "area": "보건의료",
+      "about": "접수 마감 · 필기 1/30",
+      "due": "2027-01-30",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/rehabilitation-counselor/round-11.json",
+      "title": "장애인재활상담사 국가시험 2027년 제11회",
+      "group": "장애인재활상담사 국가시험",
+      "area": "보건의료",
+      "about": "접수 마감 · 필기 1/30",
+      "due": "2027-01-30",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/prosthetist-orthotist/round-27.json",
+      "title": "의지·보조기기사 국가시험 2027년 제27회",
+      "group": "의지·보조기기사 국가시험",
+      "area": "보건의료",
+      "about": "접수 마감 · 실기 2/13",
+      "due": "2027-02-13",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/nursing-assistant/first-half.json",
+      "title": "간호조무사 국가시험 2027년 상반기",
+      "group": "간호조무사 국가시험",
+      "area": "보건의료",
+      "about": "접수 1/11~1/28 · 필기 3/12~3/20",
+      "due": "2027-03-20",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/nursing-assistant/second-half.json",
+      "title": "간호조무사 국가시험 2027년 하반기",
+      "group": "간호조무사 국가시험",
+      "area": "보건의료",
+      "about": "접수 7/20~8/6 · 필기 9/18~9/27",
+      "due": "2027-09-27",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/self-study-degree/stage-1.json",
+      "title": "독학학위제 2027년 1과정(교양과정)",
+      "group": "독학학위제",
+      "area": "학력",
+      "about": "접수 1/26~2/2 · 필기 3/14",
+      "due": "2027-03-14",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/self-study-degree/stage-2.json",
+      "title": "독학학위제 2027년 2과정(전공기초과정)",
+      "group": "독학학위제",
+      "area": "학력",
+      "about": "접수 4/13~4/20 · 필기 5/22",
+      "due": "2027-05-22",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/self-study-degree/stage-3.json",
+      "title": "독학학위제 2027년 3과정(전공심화과정)",
+      "group": "독학학위제",
+      "area": "학력",
+      "about": "접수 7/6~7/13 · 필기 8/22",
+      "due": "2027-08-22",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/self-study-degree/stage-4.json",
+      "title": "독학학위제 2027년 4과정(학위취득 종합시험)",
+      "group": "독학학위제",
+      "area": "학력",
+      "about": "접수 9/21~9/28 · 필기 10/31",
+      "due": "2027-10-31",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/csat/exam.json",
+      "title": "대학수학능력시험 2028학년도",
+      "group": "대학수학능력시험",
+      "area": "학력",
+      "about": "접수 미공고 · 필기 11/18",
+      "due": "2027-11-18",
+      "category": {
+        "name": "시험",
+        "icon": "pencil",
+        "color": 2
+      }
+    },
+    {
+      "path": "plans/2027/daegu-marathon/race.json",
+      "title": "2027 대구마라톤",
+      "group": "마라톤",
+      "area": "대회",
+      "about": "대회 2/28(일) 08:00 · 풀코스, 10km, 건강달리기 · 정기 접수 마감",
+      "due": "2027-02-28",
+      "category": {
+        "name": "운동",
+        "icon": "run",
+        "color": 1
+      }
+    },
+    {
+      "path": "plans/2027/seoul-marathon/race.json",
+      "title": "2027 서울마라톤",
+      "group": "마라톤",
+      "area": "대회",
+      "about": "대회 3/21(일) · 풀코스, 10km · 정기 접수 마감",
+      "due": "2027-03-21",
+      "category": {
+        "name": "운동",
+        "icon": "run",
+        "color": 1
       }
     }
   ]
