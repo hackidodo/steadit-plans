@@ -2,7 +2,7 @@
 
 # 스테딧 개인정보 처리방침
 
-시행일 2026년 12월 28일
+시행일 2026년 12월 31일
 
 ## 요약
 
@@ -11,7 +11,7 @@
 
 ## 휴대폰에 저장하는 정보
 
-- 직접 입력한 정보: 목표, 할 일과 완료 여부, 집중 시간, 돌아보기, 월별 목표 기록, 운동과 몸무게
+- 직접 입력한 정보: 목표, 할 일과 완료 여부, 집중 시간, 돌아보기, 월별 목표 기록, 읽은 책과 감상평, 운동과 몸무게
 - 헬스 커넥트에서 읽는 정보(허용한 경우): 운동의 종류와 시작·종료 시간, 거리, 몸무게. 최근 30일의 기록을 읽습니다.
 - 앱 설정: 화면 모드, 알림 시점, 타이머 길이 등
 
@@ -62,7 +62,7 @@
 
 # Steadit Privacy Policy
 
-Effective Dec 28, 2026
+Effective Dec 31, 2026
 
 ## Summary
 
@@ -71,7 +71,7 @@ Effective Dec 28, 2026
 
 ## What is stored on your phone
 
-- What you enter: goals, to-dos and whether they are done, focus time, reviews, monthly goal amounts, workouts and weight
+- What you enter: goals, to-dos and whether they are done, focus time, reviews, monthly goal amounts, books you read and your thoughts on them, workouts and weight
 - What is read from Health Connect, if you allow it: workout type with start and end time, distance, and weight. The last 30 days are read.
 - App settings such as appearance, reminder time and timer length
 
