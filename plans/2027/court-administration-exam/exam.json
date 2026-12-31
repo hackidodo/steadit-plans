@@ -1,0 +1,64 @@
+{
+  "steadit_plan": 1,
+  "title": "법원행정고등고시 2027년",
+  "group": "법원행정고등고시",
+  "area": "공무원",
+  "target": "합격",
+  "due": "2027-06-02",
+  "unit": "점",
+  "about": "접수 3/3~3/9 · 2차 4/23~4/24 · 인성검사 5/27 · 면접 6/2",
+  "source": "https://exam.scourt.go.kr/wex/EXSuperSvl?cmd=ex100.EX100s02Cmd&bbsid=bbs&list=3501&root=103208&parent=0&depth=0&choice=1&counter=1&textbox=&faqcheck=&serchyn=&checkhistory=0&row=&maincheck=1&allRow=3318",
+  "checked": "2026-12-31",
+  "category": {
+    "name": "시험",
+    "icon": "pencil",
+    "color": 2
+  },
+  "items": [
+    {
+      "title": "접수: 법원행정고등고시",
+      "note": "접수 기간은 3/3부터 3/9까지입니다.\n접수 시각은 공고에서 확인해 주세요.\n1차는 PSAT 심화 성적 등으로 대체합니다. PSAT 심화는 1월 18일~22일에 따로 접수합니다. 일정은 변경될 수 있습니다.",
+      "kind": "CHECK",
+      "start": "2027-03-03",
+      "end": "2027-03-03",
+      "time": 540,
+      "dday": true
+    },
+    {
+      "title": "시험: 법원행정고등고시 2차",
+      "note": "시험 기간은 4/23부터 4/24까지입니다. 배정된 날짜와 시각으로 변경해 주세요.\n일정은 변경될 수 있습니다.",
+      "kind": "CHECK",
+      "start": "2027-04-23",
+      "end": "2027-04-23",
+      "time": 540,
+      "dday": true
+    },
+    {
+      "title": "시험: 법원행정고등고시 인성검사",
+      "note": "시작 시각은 공고나 수험표에서 확인해 주세요.\n일정은 변경될 수 있습니다.",
+      "kind": "CHECK",
+      "start": "2027-05-27",
+      "end": "2027-05-27",
+      "time": 540,
+      "dday": true
+    },
+    {
+      "title": "시험: 법원행정고등고시 면접",
+      "note": "시작 시각은 공고나 수험표에서 확인해 주세요.\n제3차 시험입니다. 일정은 변경될 수 있습니다.",
+      "kind": "CHECK",
+      "start": "2027-06-02",
+      "end": "2027-06-02",
+      "time": 540,
+      "dday": true
+    },
+    {
+      "title": "발표: 법원행정고등고시 최종",
+      "note": "일정은 변경될 수 있습니다.",
+      "kind": "CHECK",
+      "start": "2027-06-09",
+      "end": "2027-06-09",
+      "time": 540,
+      "dday": true
+    }
+  ]
+}

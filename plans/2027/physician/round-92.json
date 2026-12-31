@@ -1,0 +1,37 @@
+{
+  "steadit_plan": 1,
+  "title": "의사 국가시험 2027년 제92회",
+  "group": "의사 국가시험",
+  "area": "보건의료",
+  "target": "합격",
+  "due": "2027-01-08",
+  "unit": "점",
+  "about": "접수 마감 · 필기 1/7~1/8",
+  "source": "https://www.kuksiwon.or.kr/notice/brd/m_51/view.do?seq=3974",
+  "checked": "2026-12-31",
+  "category": {
+    "name": "시험",
+    "icon": "pencil",
+    "color": 2
+  },
+  "items": [
+    {
+      "title": "시험: 의사 국가시험 필기",
+      "note": "시험 기간은 1/7부터 1/8까지입니다. 배정된 날짜와 시각으로 변경해 주세요.\n필기시험만 적었습니다. 실기시험은 이 공고에 없고 따로 공고합니다.",
+      "kind": "CHECK",
+      "start": "2027-01-07",
+      "end": "2027-01-07",
+      "time": 540,
+      "dday": true
+    },
+    {
+      "title": "발표: 의사 국가시험",
+      "note": "합격자 발표 예정일입니다.",
+      "kind": "CHECK",
+      "start": "2027-01-20",
+      "end": "2027-01-20",
+      "time": 540,
+      "dday": true
+    }
+  ]
+}

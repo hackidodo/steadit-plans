@@ -1,0 +1,37 @@
+{
+  "steadit_plan": 1,
+  "title": "지방직 9급 공채 2027년",
+  "group": "지방직 9급 공채",
+  "area": "공무원",
+  "target": "합격",
+  "due": "2027-06-19",
+  "unit": "점",
+  "about": "접수 3/22~3/26 · 필기 6/19",
+  "source": "https://local.gosi.go.kr/klid/sihum/examNewNoticeView.do?strOperOrgCd=00&strSeq=293&strClass=0&strOperYy=2026",
+  "checked": "2026-12-31",
+  "category": {
+    "name": "시험",
+    "icon": "pencil",
+    "color": 2
+  },
+  "items": [
+    {
+      "title": "접수: 지방직 9급 공채",
+      "note": "접수 기간은 3/22 09:00부터 3/26 18:00까지입니다.\n지방자치단체 한 곳에만 접수할 수 있습니다. 장소·면접·발표 날짜는 시·도별 추후 공고합니다.",
+      "kind": "CHECK",
+      "start": "2027-03-22",
+      "end": "2027-03-22",
+      "time": 540,
+      "dday": true
+    },
+    {
+      "title": "시험: 지방직 9급 공채 필기",
+      "note": "시작 시각은 공고나 수험표에서 확인해 주세요.\n8·9급 전국 동시에 시행합니다. 면접·발표는 시·도별 추후 공고합니다.",
+      "kind": "CHECK",
+      "start": "2027-06-19",
+      "end": "2027-06-19",
+      "time": 540,
+      "dday": true
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "steadit_plan": 1,
+  "title": "한국어능력시험(TOPIK) 말하기 2027년 제15회",
+  "group": "한국어능력시험(TOPIK) 말하기",
+  "area": "능력검정·학력",
+  "target": "합격",
+  "due": "2027-10-23",
+  "unit": "점",
+  "about": "접수 8/17~8/23 · 말하기 10/23",
+  "source": "https://www.topik.go.kr/TWINFO/TWINFO0011.do?bbsId=BBSMSTR00076&nttId=140003",
+  "checked": "2026-12-31",
+  "category": {
+    "name": "시험",
+    "icon": "pencil",
+    "color": 2
+  },
+  "items": [
+    {
+      "title": "접수: 한국어능력시험(TOPIK) 말하기",
+      "note": "접수 기간은 8/17부터 8/23까지입니다.\n접수 시각은 공고에서 확인해 주세요.\n국내 접수 기준입니다. 시행기관 사정에 따라 변경될 수 있습니다.",
+      "kind": "CHECK",
+      "start": "2027-08-17",
+      "end": "2027-08-17",
+      "time": 540,
+      "dday": true
+    },
+    {
+      "title": "시험: 한국어능력시험(TOPIK) 말하기 말하기",
+      "note": "시작 시각은 공고나 수험표에서 확인해 주세요.\n대한민국 시험일입니다.",
+      "kind": "CHECK",
+      "start": "2027-10-23",
+      "end": "2027-10-23",
+      "time": 540,
+      "dday": true
+    },
+    {
+      "title": "발표: 한국어능력시험(TOPIK) 말하기",
+      "note": "성적 발표일입니다.",
+      "kind": "CHECK",
+      "start": "2027-11-15",
+      "end": "2027-11-15",
+      "time": 540,
+      "dday": true
+    }
+  ]
+}

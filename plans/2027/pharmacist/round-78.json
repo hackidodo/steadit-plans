@@ -1,0 +1,37 @@
+{
+  "steadit_plan": 1,
+  "title": "약사 국가시험 2027년 제78회",
+  "group": "약사 국가시험",
+  "area": "보건의료",
+  "target": "합격",
+  "due": "2027-01-21",
+  "unit": "점",
+  "about": "접수 마감 · 필기 1/21",
+  "source": "https://www.kuksiwon.or.kr/notice/brd/m_51/view.do?seq=3974",
+  "checked": "2026-12-31",
+  "category": {
+    "name": "시험",
+    "icon": "pencil",
+    "color": 2
+  },
+  "items": [
+    {
+      "title": "시험: 약사 국가시험 필기",
+      "note": "시작 시각은 공고나 수험표에서 확인해 주세요.",
+      "kind": "CHECK",
+      "start": "2027-01-21",
+      "end": "2027-01-21",
+      "time": 540,
+      "dday": true
+    },
+    {
+      "title": "발표: 약사 국가시험",
+      "note": "합격자 발표 예정일입니다.",
+      "kind": "CHECK",
+      "start": "2027-02-11",
+      "end": "2027-02-11",
+      "time": 540,
+      "dday": true
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "steadit_plan": 1,
+  "title": "사회복지사 1급 2027년 제25회",
+  "group": "사회복지사 1급",
+  "area": "국가전문자격",
+  "target": "합격",
+  "due": "2027-01-16",
+  "unit": "점",
+  "about": "정기 접수 마감 · 시험 1/16",
+  "source": "https://www.q-net.or.kr/man004.do?id=man00402&gSite=L&gId=52&BOARD_ID=Q001&ARTL_SEQ=5279324",
+  "checked": "2026-12-31",
+  "category": {
+    "name": "시험",
+    "icon": "pencil",
+    "color": 2
+  },
+  "items": [
+    {
+      "title": "접수: 사회복지사 1급 빈자리",
+      "note": "접수 기간은 1/7 09:00부터 1/8 18:00까지입니다.\n환불로 생긴 자리만 선착순으로 접수합니다.",
+      "kind": "CHECK",
+      "start": "2027-01-07",
+      "end": "2027-01-07",
+      "time": 540,
+      "dday": true
+    },
+    {
+      "title": "시험: 사회복지사 1급",
+      "note": "시작 시각은 공고나 수험표에서 확인해 주세요.",
+      "kind": "CHECK",
+      "start": "2027-01-16",
+      "end": "2027-01-16",
+      "time": 540,
+      "dday": true
+    },
+    {
+      "title": "발표: 사회복지사 1급 합격예정자",
+      "note": "이후 응시자격 서류 심사가 있습니다.",
+      "kind": "CHECK",
+      "start": "2027-02-17",
+      "end": "2027-02-17",
+      "time": 540,
+      "dday": true
+    },
+    {
+      "title": "발표: 사회복지사 1급 최종",
+      "note": "",
+      "kind": "CHECK",
+      "start": "2027-03-24",
+      "end": "2027-03-24",
+      "time": 540,
+      "dday": true
+    }
+  ]
+}

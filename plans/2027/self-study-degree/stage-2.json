@@ -1,0 +1,46 @@
+{
+  "steadit_plan": 1,
+  "title": "독학학위제 2027년 2과정(전공기초과정)",
+  "group": "독학학위제",
+  "area": "능력검정·학력",
+  "target": "합격",
+  "due": "2027-05-22",
+  "unit": "점",
+  "about": "접수 4/13~4/20 · 필기 5/22",
+  "source": "https://bdes.nile.or.kr/nile/base/bdesMain.do",
+  "checked": "2026-12-31",
+  "category": {
+    "name": "시험",
+    "icon": "pencil",
+    "color": 2
+  },
+  "items": [
+    {
+      "title": "접수: 독학학위제",
+      "note": "접수 기간은 4/13 10:00부터 4/20 17:00까지입니다.\n일정은 변동될 수 있습니다. 과정별 상세 시행계획은 따로 공고합니다.",
+      "kind": "CHECK",
+      "start": "2027-04-13",
+      "end": "2027-04-13",
+      "time": 600,
+      "dday": true
+    },
+    {
+      "title": "시험: 독학학위제 필기",
+      "note": "시작 시각은 공고나 수험표에서 확인해 주세요.\n일정은 변동될 수 있습니다.",
+      "kind": "CHECK",
+      "start": "2027-05-22",
+      "end": "2027-05-22",
+      "time": 540,
+      "dday": true
+    },
+    {
+      "title": "발표: 독학학위제",
+      "note": "일정은 변동될 수 있습니다.",
+      "kind": "CHECK",
+      "start": "2027-06-14",
+      "end": "2027-06-14",
+      "time": 600,
+      "dday": true
+    }
+  ]
+}

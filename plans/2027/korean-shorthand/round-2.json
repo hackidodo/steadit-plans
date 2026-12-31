@@ -1,0 +1,46 @@
+{
+  "steadit_plan": 1,
+  "title": "한글속기 2027년 제2회",
+  "group": "한글속기",
+  "area": "국가기술자격",
+  "target": "합격",
+  "due": "2027-09-04",
+  "unit": "점",
+  "about": "접수 8/12~8/18 · 실기 9/4",
+  "source": "https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20261100752",
+  "checked": "2026-12-31",
+  "category": {
+    "name": "시험",
+    "icon": "pencil",
+    "color": 2
+  },
+  "items": [
+    {
+      "title": "접수: 한글속기",
+      "note": "접수 기간은 8/12부터 8/18까지입니다.\n접수 시각은 공고에서 확인해 주세요.\n1·2·3급 실기입니다.",
+      "kind": "CHECK",
+      "start": "2027-08-12",
+      "end": "2027-08-12",
+      "time": 540,
+      "dday": true
+    },
+    {
+      "title": "시험: 한글속기 실기",
+      "note": "시작 시각은 공고나 수험표에서 확인해 주세요.",
+      "kind": "CHECK",
+      "start": "2027-09-04",
+      "end": "2027-09-04",
+      "time": 540,
+      "dday": true
+    },
+    {
+      "title": "발표: 한글속기",
+      "note": "",
+      "kind": "CHECK",
+      "start": "2027-10-05",
+      "end": "2027-10-05",
+      "time": 540,
+      "dday": true
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "steadit_plan": 1,
+  "title": "행정사 2027년 제15회",
+  "group": "행정사",
+  "area": "국가전문자격",
+  "target": "합격",
+  "due": "2027-10-02",
+  "unit": "점",
+  "about": "1차 접수 4/12~4/16 · 1차 5/29 · 2차 10/2",
+  "source": "https://www.q-net.or.kr/man004.do?id=man00402&gSite=L&gId=31&BOARD_ID=Q001&ARTL_SEQ=5282729",
+  "checked": "2026-12-31",
+  "category": {
+    "name": "시험",
+    "icon": "pencil",
+    "color": 2
+  },
+  "items": [
+    {
+      "title": "접수: 행정사 1차",
+      "note": "접수 기간은 4/12 09:00부터 4/16 18:00까지입니다.\n사전 공고 기준입니다. 최종 일정은 시행계획 공고에서 확인해 주세요.",
+      "kind": "CHECK",
+      "start": "2027-04-12",
+      "end": "2027-04-12",
+      "time": 540,
+      "dday": true
+    },
+    {
+      "title": "시험: 행정사 1차",
+      "note": "시작 시각은 공고나 수험표에서 확인해 주세요.",
+      "kind": "CHECK",
+      "start": "2027-05-29",
+      "end": "2027-05-29",
+      "time": 540,
+      "dday": true
+    },
+    {
+      "title": "발표: 행정사 1차",
+      "note": "",
+      "kind": "CHECK",
+      "start": "2027-06-30",
+      "end": "2027-06-30",
+      "time": 540,
+      "dday": true
+    },
+    {
+      "title": "접수: 행정사 2차",
+      "note": "접수 기간은 7/26 09:00부터 7/30 18:00까지입니다.",
+      "kind": "CHECK",
+      "start": "2027-07-26",
+      "end": "2027-07-26",
+      "time": 540,
+      "dday": true
+    },
+    {
+      "title": "시험: 행정사 2차",
+      "note": "시작 시각은 공고나 수험표에서 확인해 주세요.",
+      "kind": "CHECK",
+      "start": "2027-10-02",
+      "end": "2027-10-02",
+      "time": 540,
+      "dday": true
+    },
+    {
+      "title": "발표: 행정사 2차",
+      "note": "",
+      "kind": "CHECK",
+      "start": "2027-12-15",
+      "end": "2027-12-15",
+      "time": 540,
+      "dday": true
+    }
+  ]
+}

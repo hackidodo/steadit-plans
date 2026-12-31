@@ -1,0 +1,46 @@
+{
+  "steadit_plan": 1,
+  "title": "경찰 순경 공채 2027년 상반기",
+  "group": "경찰 순경 공채",
+  "area": "공무원",
+  "target": "합격",
+  "due": "2027-03-20",
+  "unit": "점",
+  "about": "접수 미공고 · 필기 3/20",
+  "source": "https://public.jinhakapply.com/PoliceV2/Notice/View.aspx?CategoryID=11&CurrentPage=1&QANdx=141110",
+  "checked": "2026-12-31",
+  "category": {
+    "name": "시험",
+    "icon": "pencil",
+    "color": 2
+  },
+  "items": [
+    {
+      "title": "공고: 경찰 순경 공채",
+      "note": "원서 접수와 체력·면접 날짜는 이 공고에서 확인(추후 공고). 시험관리 사정 등에 따라 변경될 수 있습니다.",
+      "kind": "CHECK",
+      "start": "2027-02-05",
+      "end": "2027-02-05",
+      "time": 540,
+      "dday": true
+    },
+    {
+      "title": "시험: 경찰 순경 공채 필기",
+      "note": "시작 시각은 공고나 수험표에서 확인해 주세요.\n시험관리 사정 등에 따라 변경될 수 있습니다.",
+      "kind": "CHECK",
+      "start": "2027-03-20",
+      "end": "2027-03-20",
+      "time": 540,
+      "dday": true
+    },
+    {
+      "title": "발표: 경찰 순경 공채",
+      "note": "합격자 발표입니다. 시험관리 사정 등에 따라 변경될 수 있습니다.",
+      "kind": "CHECK",
+      "start": "2027-06-25",
+      "end": "2027-06-25",
+      "time": 540,
+      "dday": true
+    }
+  ]
+}

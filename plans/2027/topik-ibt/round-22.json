@@ -1,0 +1,46 @@
+{
+  "steadit_plan": 1,
+  "title": "한국어능력시험(TOPIK) IBT 2027년 제22회",
+  "group": "한국어능력시험(TOPIK) IBT",
+  "area": "능력검정·학력",
+  "target": "합격",
+  "due": "2027-11-27",
+  "unit": "점",
+  "about": "접수 9/21~9/27 · 필기 11/27",
+  "source": "https://www.topik.go.kr/TWINFO/TWINFO0011.do?bbsId=BBSMSTR00076&nttId=140003",
+  "checked": "2026-12-31",
+  "category": {
+    "name": "시험",
+    "icon": "pencil",
+    "color": 2
+  },
+  "items": [
+    {
+      "title": "접수: 한국어능력시험(TOPIK) IBT",
+      "note": "접수 기간은 9/21부터 9/27까지입니다.\n접수 시각은 공고에서 확인해 주세요.\n국내 접수 기준입니다. 시행기관 사정에 따라 변경될 수 있습니다.",
+      "kind": "CHECK",
+      "start": "2027-09-21",
+      "end": "2027-09-21",
+      "time": 540,
+      "dday": true
+    },
+    {
+      "title": "시험: 한국어능력시험(TOPIK) IBT 필기",
+      "note": "시작 시각은 공고나 수험표에서 확인해 주세요.\n대한민국 시험일입니다.",
+      "kind": "CHECK",
+      "start": "2027-11-27",
+      "end": "2027-11-27",
+      "time": 540,
+      "dday": true
+    },
+    {
+      "title": "발표: 한국어능력시험(TOPIK) IBT",
+      "note": "성적 발표일입니다.",
+      "kind": "CHECK",
+      "start": "2027-12-17",
+      "end": "2027-12-17",
+      "time": 540,
+      "dday": true
+    }
+  ]
+}

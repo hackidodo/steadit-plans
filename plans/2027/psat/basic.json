@@ -1,0 +1,46 @@
+{
+  "steadit_plan": 1,
+  "title": "공직적격성평가(PSAT) 2027년 기본",
+  "group": "공직적격성평가(PSAT)",
+  "area": "공무원",
+  "target": "합격",
+  "due": "2027-07-10",
+  "unit": "점",
+  "about": "접수 5/17~5/21 · 필기 7/10",
+  "source": "https://www.mpm.go.kr/mpm/comm/newsPress/newsPressRelease/?cntId=4360&mode=view",
+  "checked": "2026-12-31",
+  "category": {
+    "name": "시험",
+    "icon": "pencil",
+    "color": 2
+  },
+  "items": [
+    {
+      "title": "접수: 공직적격성평가(PSAT)",
+      "note": "접수 기간은 5/17 09:00부터 5/21 18:00까지입니다.\n국가직 7급·지방직 7급 공채에 쓰는 성적입니다. 채용시험 원서는 따로 접수해야 합니다. 시험관리 사정 등에 따라 변경될 수 있습니다.",
+      "kind": "CHECK",
+      "start": "2027-05-17",
+      "end": "2027-05-17",
+      "time": 540,
+      "dday": true
+    },
+    {
+      "title": "시험: 공직적격성평가(PSAT) 필기",
+      "note": "시작 시각은 공고나 수험표에서 확인해 주세요.\n시험 장소 공고는 7월 2일입니다. 시험관리 사정 등에 따라 변경될 수 있습니다.",
+      "kind": "CHECK",
+      "start": "2027-07-10",
+      "end": "2027-07-10",
+      "time": 540,
+      "dday": true
+    },
+    {
+      "title": "발표: 공직적격성평가(PSAT)",
+      "note": "성적 발표입니다. 시험관리 사정 등에 따라 변경될 수 있습니다.",
+      "kind": "CHECK",
+      "start": "2027-08-03",
+      "end": "2027-08-03",
+      "time": 540,
+      "dday": true
+    }
+  ]
+}

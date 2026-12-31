@@ -1,0 +1,46 @@
+{
+  "steadit_plan": 1,
+  "title": "박물관 및 미술관 준학예사 2027년 제28회",
+  "group": "박물관 및 미술관 준학예사",
+  "area": "국가전문자격",
+  "target": "합격",
+  "due": "2027-11-13",
+  "unit": "점",
+  "about": "접수 10/25~10/29 · 시험 11/13",
+  "source": "https://www.q-net.or.kr/man004.do?id=man00402&gSite=L&gId=35&BOARD_ID=Q001&ARTL_SEQ=5282729",
+  "checked": "2026-12-31",
+  "category": {
+    "name": "시험",
+    "icon": "pencil",
+    "color": 2
+  },
+  "items": [
+    {
+      "title": "접수: 박물관 및 미술관 준학예사",
+      "note": "접수 기간은 10/25 09:00부터 10/29 18:00까지입니다.\n사전 공고 기준입니다. 최종 일정은 시행계획 공고에서 확인해 주세요.",
+      "kind": "CHECK",
+      "start": "2027-10-25",
+      "end": "2027-10-25",
+      "time": 540,
+      "dday": true
+    },
+    {
+      "title": "시험: 박물관 및 미술관 준학예사",
+      "note": "시작 시각은 공고나 수험표에서 확인해 주세요.",
+      "kind": "CHECK",
+      "start": "2027-11-13",
+      "end": "2027-11-13",
+      "time": 540,
+      "dday": true
+    },
+    {
+      "title": "발표: 박물관 및 미술관 준학예사",
+      "note": "",
+      "kind": "CHECK",
+      "start": "2027-12-29",
+      "end": "2027-12-29",
+      "time": 540,
+      "dday": true
+    }
+  ]
+}

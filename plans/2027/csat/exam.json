@@ -1,0 +1,37 @@
+{
+  "steadit_plan": 1,
+  "title": "대학수학능력시험 2028학년도",
+  "group": "대학수학능력시험",
+  "area": "능력검정·학력",
+  "target": "합격",
+  "due": "2027-11-18",
+  "unit": "점",
+  "about": "접수 미공고 · 필기 11/18",
+  "source": "https://www.suneung.re.kr/boardCnts/fileDown.do?fileSeq=327fd7d3943d2e125e73a6d8a9883491",
+  "checked": "2026-12-31",
+  "category": {
+    "name": "시험",
+    "icon": "pencil",
+    "color": 2
+  },
+  "items": [
+    {
+      "title": "시험: 대학수학능력시험 필기",
+      "note": "시작 시각은 공고나 수험표에서 확인해 주세요.\n업무 상황에 따라 변경될 수 있습니다. 세부 시행계획은 아직 공고되지 않았습니다.",
+      "kind": "CHECK",
+      "start": "2027-11-18",
+      "end": "2027-11-18",
+      "time": 540,
+      "dday": true
+    },
+    {
+      "title": "발표: 대학수학능력시험",
+      "note": "성적 통지일입니다. 업무 상황에 따라 변경될 수 있습니다.",
+      "kind": "CHECK",
+      "start": "2027-12-10",
+      "end": "2027-12-10",
+      "time": 540,
+      "dday": true
+    }
+  ]
+}
