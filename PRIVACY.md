@@ -11,7 +11,7 @@
 
 ## 휴대폰에 저장하는 정보
 
-- 직접 입력한 정보: 목표, 할 일과 완료 여부, 집중 시간, 돌아보기, 월별 목표 기록, 읽은 책과 별점·감상평, 운동과 몸무게
+- 직접 입력한 정보: 목표, 할 일과 완료 여부, 집중 시간, 돌아보기, 월별 목표 기록, 읽을 책과 읽은 책, 별점·감상평, 운동과 몸무게
 - 헬스 커넥트에서 읽는 정보(허용한 경우): 운동의 종류와 시작·종료 시간, 거리, 몸무게. 최근 30일의 기록을 읽습니다.
 - 앱 설정: 화면 모드, 알림 시점, 타이머 길이 등
 
@@ -25,7 +25,7 @@
 ## 인터넷 사용
 
 - '저장소에서 찾기'를 누를 때만 GitHub의 공개 저장소에서 일정 목록과 파일을 받습니다. 사용자의 기록과 기기 정보는 보내지 않습니다.
-- 독서 기록에 서점 링크를 붙여 넣을 때만 그 서점(교보문고, YES24, 알라딘, 리디)의 책 페이지에서 제목, 저자, 출판사를 가져옵니다. 사용자의 기록은 보내지 않습니다. 교보문고 페이지는 휴대폰의 웹뷰로 열기 때문에 휴대폰 기종과 안드로이드 버전이 함께 전달될 수 있으며, 쿠키는 저장하지 않습니다.
+- 읽을 책이나 독서 기록에 서점 링크를 붙여 넣을 때만 그 서점(교보문고, YES24, 알라딘, 리디)의 책 페이지에서 제목, 저자, 출판사를 가져옵니다. 사용자의 기록은 보내지 않습니다. 교보문고 페이지는 휴대폰의 웹뷰로 열기 때문에 휴대폰 기종과 안드로이드 버전이 함께 전달될 수 있으며, 쿠키는 저장하지 않습니다.
 - 이때 GitHub와 서점은 다른 웹사이트처럼 IP 주소와 요청 시각 같은 접속 정보를 받을 수 있으며, 각 사이트의 개인정보 처리방침이 적용됩니다.
 
 ## 직접 내보내는 정보
@@ -72,7 +72,7 @@ Effective Jan 1, 2027
 
 ## What is stored on your phone
 
-- What you enter: goals, to-dos and whether they are done, focus time, reviews, monthly goal amounts, books you read with your ratings and thoughts, workouts and weight
+- What you enter: goals, to-dos and whether they are done, focus time, reviews, monthly goal amounts, books you plan to read or have read with your ratings and thoughts, workouts and weight
 - What is read from Health Connect, if you allow it: workout type with start and end time, distance, and weight. The last 30 days are read.
 - App settings such as appearance, reminder time and timer length
 
@@ -86,7 +86,7 @@ Effective Jan 1, 2027
 ## Internet use
 
 - Only when you tap 'Browse the repository', the app downloads the plan list and files from a public GitHub repository. It does not send your records or device information.
-- Only when you paste a bookstore link into a reading record, the app gets the title, author and publisher from that store's book page (Kyobo, YES24, Aladin or Ridi). It does not send your records. Kyobo pages are opened with the phone's WebView, so your phone model and Android version may be sent, and no cookies are kept.
+- Only when you paste a bookstore link into a book to read or a reading record, the app gets the title, author and publisher from that store's book page (Kyobo, YES24, Aladin or Ridi). It does not send your records. Kyobo pages are opened with the phone's WebView, so your phone model and Android version may be sent, and no cookies are kept.
 - As with any website, GitHub and the stores may receive connection data such as your IP address and the time of the request, under their own privacy policies.
 
 ## What you choose to export

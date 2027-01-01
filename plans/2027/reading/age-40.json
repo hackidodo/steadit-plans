@@ -1,0 +1,41 @@
+{
+  "steadit_plan": 1,
+  "title": "40대 추천 도서",
+  "group": "연령대별 추천 도서",
+  "area": "독서",
+  "due": "2027-12-31",
+  "unit": "권",
+  "about": "21권 · 출처: 국립중앙도서관 사서추천도서(4050), 도서관 정보나루 40대 대출 순위",
+  "source": "https://www.nl.go.kr/NL/contents/N20500000000.do?page=1&viewCount=40&schM=list&schCode=425&schOpt1=4255 https://www.data4library.kr/",
+  "checked": "2027-01-01",
+  "category": {
+    "name": "독서",
+    "icon": "read",
+    "color": 3
+  },
+  "pick": true,
+  "books": [
+    {"part": "사서 추천", "title": "마흔의 품격", "author": "김철영", "press": "에디토리"},
+    {"part": "사서 추천", "title": "우리가 잠들지 못하는 11가지 이유", "author": "에이다 칼훈", "press": "라이팅하우스"},
+    {"part": "사서 추천", "title": "철학자와 달리기", "author": "마크 롤랜즈", "press": "유노북스"},
+    {"part": "사서 추천", "title": "취미는 식물", "author": "권지연", "press": "김반장스튜디오"},
+    {"part": "사서 추천", "title": "사이보그 가족의 밭농사", "author": "황승희", "press": "푸른향기"},
+    {"part": "사서 추천", "title": "초원서점 믹스테잎", "author": "초사장", "press": "한스미디어"},
+    {"part": "사서 추천", "title": "오십, 인생의 재발견", "author": "구자복", "press": "더퀘스트"},
+    {"part": "사서 추천", "title": "어른 이후의 어른", "author": "모야 사너", "press": "엘리"},
+    {"part": "사서 추천", "title": "해내려는 마음은 늙지 않는다", "author": "김원곤", "press": "청림출판"},
+    {"part": "사서 추천", "title": "걷는 존재", "author": "애나벨 스트리츠", "press": "위즈덤하우스"},
+    {"part": "사서 추천", "title": "시어머니 유품정리", "author": "가키야 미우", "press": "문예춘추사"},
+    {"part": "사서 추천", "title": "인생, 예술", "author": "윤혜정", "press": "을유문화사"},
+    {"part": "많이 빌린 책", "title": "긴긴밤", "author": "루리", "press": "문학동네"},
+    {"part": "많이 빌린 책", "title": "안녕이라 그랬어", "author": "김애란", "press": "문학동네"},
+    {"part": "많이 빌린 책", "title": "순례 주택", "author": "유은실", "press": "비룡소"},
+    {"part": "많이 빌린 책", "title": "불편한 편의점", "author": "김호연", "press": "나무옆의자"},
+    {"part": "많이 빌린 책", "title": "사춘기 엄마의 오장육부", "author": "나민애", "press": "서교책방"},
+    {"part": "많이 빌린 책", "title": "소년이 온다", "author": "한강", "press": "창비"},
+    {"part": "많이 빌린 책", "title": "혼모노", "author": "성해나", "press": "창비"},
+    {"part": "많이 빌린 책", "title": "모순", "author": "양귀자", "press": "쓰다"},
+    {"part": "많이 빌린 책", "title": "홍학의 자리", "author": "정해연", "press": "문학동네"}
+  ],
+  "items": []
+}

@@ -5,7 +5,7 @@ import datetime, itertools, json, pathlib, re, sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 KINDS = {"STUDY", "RUN", "WEIGHT", "CHECK"}
 # 앱의 목록과 README에 나오는 분야의 순서. 여기에 없는 분야는 맨 뒤에 온다.
-AREAS = ["한국사·어학", "국가기술자격", "국가전문자격", "공무원", "보건의료", "학력", "대회"]
+AREAS = ["한국사·어학", "독서", "국가기술자격", "국가전문자격", "공무원", "보건의료", "학력", "대회"]
 
 
 def rank(area):
@@ -34,8 +34,20 @@ def check(o):
     if c:
         need(0 < len(c.get("name", "").strip()) <= 30, "카테고리 이름을 30자 이내로 적어 주세요")
         num("color", c.get("color", 0), 0, 9)
-    need(1 <= len(o.get("items", [])) <= 500, "할 일은 1~500개여야 합니다")
-    for i in o["items"]:
+    books, items = o.get("books", []), o.get("items", [])
+    need(len(books) <= 3000, "책은 3000권까지 적을 수 있습니다")
+    for n, b in enumerate(books, 1):
+        need(0 < len(b.get("title", "").strip()) <= 200, f"{n}번째 책의 제목을 200자 이내로 적어 주세요")
+        for k, most in (("author", 100), ("press", 100), ("part", 30)):
+            need(len(b.get(k, "")) <= most, f"{b['title']}: {k}이(가) {most}자를 넘습니다")
+    names = [re.sub(r"[\W_]", "", b["title"]).lower() for b in books]
+    need(len(names) == len(set(names)), "같은 책이 두 번 들어 있습니다")
+    num("total", o.get("total", 0), 0, 100_000)
+    need(isinstance(o.get("total", 0), int), "total은 정수여야 합니다")
+    need(isinstance(o.get("pick", False), bool) and not (o.get("pick") and (not books or o.get("total"))), "pick은 책 목록에만 쓰고, total과 함께 쓰지 않습니다")
+    need(not books or (c and c.get("icon") == "read" and o.get("unit") == "권"), "책 목록에는 독서 카테고리(icon: read)와 unit '권'이 필요합니다")
+    need((0 if books else 1) <= len(items) <= 500, "할 일은 1~500개여야 합니다. 책 목록이 있으면 없어도 됩니다")
+    for i in items:
         t = i.get("title", "")
         need(0 < len(t.strip()) <= 100, "할 일의 이름을 100자 이내로 적어 주세요")
         need(len(i.get("note", "")) <= 1000, f"{t}: 메모가 1000자를 넘습니다")

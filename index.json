@@ -600,6 +600,110 @@
       }
     },
     {
+      "path": "plans/2027/reading/age-10-1-elementary.json",
+      "title": "초등학생 추천 도서",
+      "group": "연령대별 추천 도서",
+      "area": "독서",
+      "about": "369권 · 출처: 국립어린이청소년도서관 사서추천도서, 경기도 교과연계 도서목록",
+      "due": "2027-12-31",
+      "category": {
+        "name": "독서",
+        "icon": "read",
+        "color": 3
+      }
+    },
+    {
+      "path": "plans/2027/reading/age-10-2-middle.json",
+      "title": "중학생 추천 도서",
+      "group": "연령대별 추천 도서",
+      "area": "독서",
+      "about": "191권 · 출처: 국립어린이청소년도서관 사서추천도서, 경기도 교과연계 도서목록",
+      "due": "2027-12-31",
+      "category": {
+        "name": "독서",
+        "icon": "read",
+        "color": 3
+      }
+    },
+    {
+      "path": "plans/2027/reading/age-10-3-high.json",
+      "title": "고등학생 추천 도서",
+      "group": "연령대별 추천 도서",
+      "area": "독서",
+      "about": "194권 · 출처: 국립어린이청소년도서관 사서추천도서, 경기도 교과연계 도서목록",
+      "due": "2027-12-31",
+      "category": {
+        "name": "독서",
+        "icon": "read",
+        "color": 3
+      }
+    },
+    {
+      "path": "plans/2027/reading/age-20.json",
+      "title": "20대 추천 도서",
+      "group": "연령대별 추천 도서",
+      "area": "독서",
+      "about": "32권 · 출처: 국립중앙도서관 사서추천도서(청년), 도서관 정보나루 20대 대출 순위",
+      "due": "2027-12-31",
+      "category": {
+        "name": "독서",
+        "icon": "read",
+        "color": 3
+      }
+    },
+    {
+      "path": "plans/2027/reading/age-30.json",
+      "title": "30대 추천 도서",
+      "group": "연령대별 추천 도서",
+      "area": "독서",
+      "about": "27권 · 출처: 국립중앙도서관 사서추천도서(청년), 도서관 정보나루 30대 대출 순위",
+      "due": "2027-12-31",
+      "category": {
+        "name": "독서",
+        "icon": "read",
+        "color": 3
+      }
+    },
+    {
+      "path": "plans/2027/reading/age-40.json",
+      "title": "40대 추천 도서",
+      "group": "연령대별 추천 도서",
+      "area": "독서",
+      "about": "21권 · 출처: 국립중앙도서관 사서추천도서(4050), 도서관 정보나루 40대 대출 순위",
+      "due": "2027-12-31",
+      "category": {
+        "name": "독서",
+        "icon": "read",
+        "color": 3
+      }
+    },
+    {
+      "path": "plans/2027/reading/age-50.json",
+      "title": "50대 추천 도서",
+      "group": "연령대별 추천 도서",
+      "area": "독서",
+      "about": "32권 · 출처: 국립중앙도서관 사서추천도서(4050), 도서관 정보나루 50대 대출 순위",
+      "due": "2027-12-31",
+      "category": {
+        "name": "독서",
+        "icon": "read",
+        "color": 3
+      }
+    },
+    {
+      "path": "plans/2027/reading/age-60.json",
+      "title": "60대 이상 추천 도서",
+      "group": "연령대별 추천 도서",
+      "area": "독서",
+      "about": "1,469권 · 출처: 대구 수성도서관 어르신추천도서, 도서관 정보나루 60대 이상 대출 순위",
+      "due": "2027-12-31",
+      "category": {
+        "name": "독서",
+        "icon": "read",
+        "color": 3
+      }
+    },
+    {
       "path": "plans/2027/business-data-visualization/01-written.json",
       "title": "경영정보시각화능력 2027년 1월 필기",
       "group": "경영정보시각화능력",
